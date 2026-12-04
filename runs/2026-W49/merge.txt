@@ -1,0 +1,3 @@
+MERGE macro.md: принято 15, отклонено 1, классы ['annual', 'slow']
+MERGE_STATS profile=macro.md replaced_by_id=9 replaced_by_topic=0 refreshed=1 appended=5 older_rejected=1 unknown_ids=0 stale_left=4
+  ✗ Срок действия пункта 2 постановления Правительства № 1538 о курсовых экспортных  — старее кешевого: as_of 2025-01-01 < 2026-08-20 — кеш не тронут, находка остаётся в market_<ИНН>.json

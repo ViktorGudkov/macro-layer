@@ -1,0 +1,3448 @@
+{
+ "today": "2026-12-04",
+ "days": 35,
+ "items": [
+  {
+   "source": "vedomosti",
+   "date": "2026-12-04",
+   "title": "Кабмин расширил перечень высокотехнологичного оборудования для налоговой льготы",
+   "url": "https://www.vedomosti.ru/economics/news/2026/12/04/1417998-visokotehnologichnogo-oborudovaniya-lgoti",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-12-04",
+   "title": "Компания обжалует в ВС налог на поступления от биржевых овернайтов",
+   "url": "https://www.vedomosti.ru/economics/articles/2026/12/04/1417904-nalog-na-postupleniya-ot-birzhevih-overnaitov",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "gov_docs",
+   "date": "2026-12-04",
+   "title": "Правительство дополнило перечень российского высокотехнологичного оборудования, приобретая которое компании могут получать налоговую льготу",
+   "url": "http://government.ru/docs/60648/",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cbr_events",
+   "date": "2026-12-04",
+   "title": "Кредитные рейтинги для активов при расчете капитала цифрового депозитария",
+   "url": "https://www.cbr.ru/press/event/?id=33052",
+   "rubric": "",
+   "segments": [
+    "finansirovanie"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-12-03",
+   "title": "В России зафиксирована самая низкая безработица среди крупнейших экономик мира",
+   "url": "https://www.vedomosti.ru/economics/news/2026/12/03/1417562-rossii-zafiksirovana",
+   "rubric": "",
+   "segments": [
+    "trud"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-12-03",
+   "title": "Эксперты назвали меры для сокращения разрыва между бедными и богатыми регионами",
+   "url": "https://www.vedomosti.ru/economics/articles/2026/12/03/1417516-eksperti-nazvali-meri-dlya-sokrascheniya",
+   "rubric": "",
+   "segments": [
+    "byudzhet",
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "minfin",
+   "date": "2026-12-03",
+   "title": "Ольга Доронина: Около 3 трлн рублей из бюджета направят на льготные ипотечные программы в ближайшей трехлетке",
+   "url": "https://minfin.gov.ru/ru/press-center/?id_4=40806",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "minfin",
+   "date": "2026-12-03",
+   "title": "О нефтегазовых доходах и проведении операций по покупке/продаже иностранной валюты и золота на внутреннем валютном рынке",
+   "url": "https://minfin.gov.ru/ru/press-center/?id_4=40804",
+   "rubric": "",
+   "segments": [
+    "byudzhet",
+    "vneshtorg"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "gov_docs",
+   "date": "2026-12-03",
+   "title": "Правительство утвердило решение о списании части задолженности по бюджетным кредитам ещё четырём регионам",
+   "url": "http://government.ru/docs/60635/",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "gov_docs",
+   "date": "2026-12-03",
+   "title": "Правительство утвердило порядок субсидирования создания волоконно-оптических линий связи в регионах и выделило средства на их строительство в Ненецком и Чукотском автономных округах",
+   "url": "http://government.ru/docs/60634/",
+   "rubric": "",
+   "segments": [
+    "podderzhka"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-12-02",
+   "title": "МРОТ в Москве вырастет до 43 107 рублей с 1 января 2027 года",
+   "url": "https://www.vedomosti.ru/economics/news/2026/12/02/1417461-mrot-v-moskve-virastet",
+   "rubric": "",
+   "segments": [
+    "trud"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "minfin",
+   "date": "2026-12-02",
+   "title": "Минфин России исполнил обязательства по выплате купонного дохода по номинированным в китайских юанях облигациям федерального займа",
+   "url": "https://minfin.gov.ru/ru/press-center/?id_4=40801",
+   "rubric": "",
+   "segments": [
+    "finansirovanie"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cbr_press",
+   "date": "2026-12-02",
+   "title": "Результаты мониторинга максимальных процентных ставок кредитных организаций (02.12.2026)",
+   "url": "https://www.cbr.ru/press/PR/?file=639318308662919901BANK_SECTOR.htm",
+   "rubric": "",
+   "segments": [
+    "finansirovanie"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cbr_press",
+   "date": "2026-12-02",
+   "title": "Банк России возобновляет проведение аукционов репо на срок 1 месяц (02.12.2026)",
+   "url": "https://www.cbr.ru/press/PR/?file=639318226199861438DKP.htm",
+   "rubric": "",
+   "segments": [
+    "byudzhet",
+    "dkp",
+    "finansirovanie"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-12-01",
+   "title": "Силуанов: Минфин сократит план заимствований на 200–300 млрд рублей в 2026 году",
+   "url": "https://www.vedomosti.ru/economics/news/2026/12/01/1417118-minfin-sokratit-plan-zaimstvovanii",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-12-01",
+   "title": "Путин посоветовал Набиуллиной «не напрягаться» из-за поддержки инвестиций",
+   "url": "https://www.vedomosti.ru/economics/news/2026/12/01/1417013-posovetoval-nabiullinoi",
+   "rubric": "",
+   "segments": [
+    "podderzhka"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-12-01",
+   "title": "Путин: дефицит бюджета России составит около 3% ВВП по итогам 2026 года",
+   "url": "https://www.vedomosti.ru/economics/news/2026/12/01/1417010-putin-defitsit-byudzheta",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-12-01",
+   "title": "Путин: у России лучший в мире показатель госдолга к ВВП",
+   "url": "https://www.vedomosti.ru/economics/news/2026/12/01/1417008-putin-u-rossii-luchshii",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-12-01",
+   "title": "Путин: экономика России продолжает развиваться, несмотря на санкции",
+   "url": "https://www.vedomosti.ru/economics/news/2026/12/01/1417005-putin-ekonomika-rossii-prodolzhaet",
+   "rubric": "",
+   "segments": [
+    "vneshtorg"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-12-01",
+   "title": "Решетников: самым дефицитным ресурсом в экономике России стали люди",
+   "url": "https://www.vedomosti.ru/economics/news/2026/12/01/1416924-samim-defitsitnim-resursom",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-12-01",
+   "title": "Собянин подписал закон о бюджете Москвы на 2027–2029 годы",
+   "url": "https://www.vedomosti.ru/economics/news/2026/12/01/1416903-zakon-o-byudzhete",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-12-01",
+   "title": "Силуанов: инвесторы не оценили действия правительства в вопросе бюджета",
+   "url": "https://www.vedomosti.ru/economics/news/2026/12/01/1416883-siluanov-investori",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-12-01",
+   "title": "Госдолг США достиг $40,8 трлн",
+   "url": "https://www.vedomosti.ru/economics/news/2026/12/01/1416815-gosdolg-ssha-dostig",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-12-01",
+   "title": "Что рассказал Путин о налогах на криптовалюты и новом инвестцикле",
+   "url": "https://www.vedomosti.ru/economics/articles/2026/12/01/1417011-putin-investtsikle",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-12-01",
+   "title": "Почему дефицит торгового баланса США вновь на максимуме",
+   "url": "https://www.vedomosti.ru/economics/articles/2026/12/01/1416782-defitsit-torgovogo-balansa-ssha",
+   "rubric": "",
+   "segments": [
+    "byudzhet",
+    "vneshtorg"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-30",
+   "title": "Путин подписал закон о федеральном бюджете на 2027–2029 годы",
+   "url": "https://www.vedomosti.ru/economics/news/2026/11/30/1416793-putin-podpisal-zakon",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-30",
+   "title": "Путин подписал закон об изменениях в Налоговом кодексе",
+   "url": "https://www.vedomosti.ru/economics/news/2026/11/30/1416756-izmeneniyah-nalogovom",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-30",
+   "title": "Минцифры предложило налоговую отсрочку для «Яндекса» и VK после атак на ЦОДы",
+   "url": "https://www.vedomosti.ru/economics/news/2026/11/30/1416535-nalogovuyu-otsrochku",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "minfin",
+   "date": "2026-11-30",
+   "title": "Президент России Владимир Путин подписал законы «бюджетного пакета»",
+   "url": "https://minfin.gov.ru/ru/press-center/?id_4=40797",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "gov_docs",
+   "date": "2026-11-30",
+   "title": "Михаил Мишустин дал поручения по итогам стратегической сессии, посвящённой реализации нацпроектов техлидерства",
+   "url": "http://government.ru/docs/60591/",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "gov_docs",
+   "date": "2026-11-30",
+   "title": "Правительство выделило ещё более 200 млн рублей на развитие особых экономических зон и моногородов",
+   "url": "http://government.ru/docs/60586/",
+   "rubric": "",
+   "segments": [
+    "podderzhka"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cbr_events",
+   "date": "2026-11-30",
+   "title": "Банк России провел Совет руководителей уполномоченных органов по регулированию рынков ценных бумаг государств – участников СНГ",
+   "url": "https://www.cbr.ru/press/event/?id=33033",
+   "rubric": "",
+   "segments": [
+    "finansirovanie"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-29",
+   "title": "FT: ЕС может отложить выплаты по «ковидным долгам» при согласовании бюджета",
+   "url": "https://www.vedomosti.ru/politics/news/2026/11/29/1416327-es-mozhet-otlozhit-viplati",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-11-28",
+   "title": "<Информация> Минэкономразвития России \"О ставках вывозных таможенных пошлин на нефть и отдельные категории товаров, выработанных из нефти, на период с 1 по 31 декабря 2026 года\"",
+   "url": "https://www.consultant.ru/document/cons_doc_LAW_549801/",
+   "rubric": "ВНЕШНЕЭКОНОМИЧЕСКАЯ ДЕЯТЕЛЬНОСТЬ. ТАМОЖЕННОЕ ДЕЛО",
+   "segments": [
+    "vneshtorg"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-11-28",
+   "title": "<Информация> ФНС России \"Как оформить социальный налоговый вычет за лечение родителей\"",
+   "url": "https://www.consultant.ru/document/cons_doc_LAW_549692/",
+   "rubric": "НАЛОГИ, СБОРЫ И ДРУГИЕ ОБЯЗАТЕЛЬНЫЕ ПЛАТЕЖИ",
+   "segments": [
+    "nalogi",
+    "trud"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-11-28",
+   "title": "<Информационное сообщение> Росалкогольтабакконтроля \"Для производителей и импортеров алкогольной продукции\"",
+   "url": "https://www.consultant.ru/document/cons_doc_LAW_549493/",
+   "rubric": "ПРОМЫШЛЕННОСТЬ",
+   "segments": [
+    "podderzhka",
+    "vneshtorg"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-11-28",
+   "title": "\"МР 3.1.0424-26. 3.1. Профилактика инфекционных болезней. Мониторинг за распространением штаммов ВИЧ, резистентных к антиретровирусным препаратам, и лабораторные методы выявления маркеров генетической устойчивости человека к вирусу иммунодефицита человека. Методические рекомендации\" (утв. Главным го",
+   "url": "https://www.consultant.ru/document/cons_doc_LAW_549467/",
+   "rubric": "ЗДРАВООХРАНЕНИЕ",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-11-28",
+   "title": "Проект Федерального закона N 617-9 \"О внесении изменений в части первую и вторую Налогового кодекса Российской Федерации и отдельные законодательные акты Российской Федерации и признании утратившей силу части 5 статьи 5 Федерального закона \"О внесении изменений в отдельные законодательные акты Росси",
+   "url": "https://www.consultant.ru/cons/cgi/online.cgi?req=doc;base=PRJ;n=280720",
+   "rubric": "НАЛОГИ, СБОРЫ И ДРУГИЕ ОБЯЗАТЕЛЬНЫЕ ПЛАТЕЖИ",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-11-28",
+   "title": "Проект Приказа ФНС России \"Об утверждении формы налоговой декларации по налогу на добавленную стоимость по операциям по реализации иностранными налогоплательщиками услуг в электронной форме, товаров посредством электронных торговых площадок и по операциям по ввозу товаров электронной торговли, приоб",
+   "url": "https://www.consultant.ru/cons/cgi/online.cgi?req=doc;base=PNPA;n=128025",
+   "rubric": "НАЛОГИ, СБОРЫ И ДРУГИЕ ОБЯЗАТЕЛЬНЫЕ ПЛАТЕЖИ",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-11-28",
+   "title": "Проект Приказа МВД России \"Об утверждении перечня профессий (специальностей, должностей) иностранных граждан и лиц без гражданства - квалифицированных специалистов, имеющих право на получение вида на жительство в Российской Федерации без получения разрешения на временное проживание\"",
+   "url": "https://www.consultant.ru/cons/cgi/online.cgi?req=doc;base=PNPA;n=127989",
+   "rubric": "КОНСТИТУЦИОННЫЙ СТРОЙ. ОСНОВЫ ГОСУДАРСТВЕННОГО УПРАВЛЕНИЯ",
+   "segments": [
+    "trud"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-11-28",
+   "title": "Проект Федерального закона N 619-9 \"О внесении изменений в отдельные законодательные акты Российской Федерации, приостановлении действия отдельных положений законодательных актов Российской Федерации, признании утратившими силу отдельных положений законодательных актов Российской Федерации и об уста",
+   "url": "https://storage.consultant.ru/site20/202611/23/pr_fz_231126-619-3.rtf",
+   "rubric": "ФИНАНСЫ. БЮДЖЕТ",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-27",
+   "title": "СФ одобрил повышение НДФЛ на пассивные доходы россиян до 22%",
+   "url": "https://www.vedomosti.ru/economics/news/2026/11/27/1416025-sf-odobril",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-27",
+   "title": "Совет Федерации одобрил закон о бюджете РФ на 2027–2029 годы",
+   "url": "https://www.vedomosti.ru/economics/news/2026/11/27/1416005-zakon-o-byudzhete",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-27",
+   "title": "Кабмин обнулил экспортные пошлины на горох, нут и чечевицу до конца марта",
+   "url": "https://www.vedomosti.ru/economics/news/2026/11/27/1415963-kabmin-obnulil",
+   "rubric": "",
+   "segments": [
+    "vneshtorg"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-27",
+   "title": "Силуанов: снижение зависимости бюджета от энергоресурсов укрепляет его",
+   "url": "https://www.vedomosti.ru/economics/news/2026/11/27/1415960-snizhenie-zavisimosti",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-27",
+   "title": "Силуанов: бюджет РФ минимизирует последствия санкций для населения",
+   "url": "https://www.vedomosti.ru/economics/news/2026/11/27/1415957-minimiziruet-posledstviya-sanktsii",
+   "rubric": "",
+   "segments": [
+    "byudzhet",
+    "vneshtorg"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-27",
+   "title": "Австралия обяжет экспортеров оставлять до 20% СПГ на внутреннем рынке",
+   "url": "https://www.vedomosti.ru/economics/news/2026/11/27/1415872-avstraliya-obyazhet",
+   "rubric": "",
+   "segments": [
+    "vneshtorg"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-27",
+   "title": "Минфин оценил допдоходы региональных бюджетов от мер по обелению экономики",
+   "url": "https://www.vedomosti.ru/economics/articles/2026/11/27/1416099-minfin-otsenil-dopdohodi",
+   "rubric": "",
+   "segments": [
+    "byudzhet",
+    "nalogi",
+    "podderzhka"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-27",
+   "title": "Бюджет раздора: что мировые СМИ пишут о провальном саммите ЕС",
+   "url": "https://www.vedomosti.ru/economics/articles/2026/11/27/1416024-byudzhet-es",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-27",
+   "title": "Вывести граждан из-под санкций и заработать для регионов: Силуанов выступил в СФ",
+   "url": "https://www.vedomosti.ru/economics/articles/2026/11/27/1416015-siluanov-vistupil",
+   "rubric": "",
+   "segments": [
+    "byudzhet",
+    "vneshtorg"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "minfin",
+   "date": "2026-11-27",
+   "title": "Совет Федерации одобрил федеральный бюджет на 2027-2029 годы",
+   "url": "https://minfin.gov.ru/ru/press-center/?id_4=40793",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "gov_docs",
+   "date": "2026-11-27",
+   "title": "Правительство установило временный запрет на вывоз из России гречихи и обнулило вывозные пошлины на горох, нут и чечевицу",
+   "url": "http://government.ru/docs/60571/",
+   "rubric": "",
+   "segments": [
+    "vneshtorg"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-11-27",
+   "title": "Постановление Правительства РФ от 27.11.2026 N 1593 \"О внесении изменения в постановление Правительства Российской Федерации от 28 декабря 2023 г. N 2359\"",
+   "url": "https://www.consultant.ru/document/cons_doc_LAW_549893/",
+   "rubric": "ПРОМЫШЛЕННОСТЬ",
+   "segments": [
+    "podderzhka"
+   ],
+   "why": "rubric",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-11-27",
+   "title": "Постановление Правительства РФ от 27.11.2026 N 1601 \"Об утверждении Правил предоставления изготовителем товара информации (технической документации), необходимой для технического обслуживания и ремонта товара\"",
+   "url": "https://www.consultant.ru/document/cons_doc_LAW_549886/",
+   "rubric": "ХОЗЯЙСТВЕННАЯ ДЕЯТЕЛЬНОСТЬ",
+   "segments": [
+    "podderzhka"
+   ],
+   "why": "rubric",
+   "known": false
+  },
+  {
+   "source": "cons_bills",
+   "date": "2026-11-27",
+   "title": "Проект Федерального закона N 37773-9\"О внесении изменений в Налоговый кодекс Российской Федерации в части предоставления социального налогового вычета по расходам на обучение близких родственников\"(ред., внесенная в ГД ФС РФ, текст по состоянию на 18.11.2026)",
+   "url": "https://www.consultant.ru/law/review/209890778.html#utm_campaign=rss_zw&utm_source=rss_reader&utm_medium=rss",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_bills",
+   "date": "2026-11-27",
+   "title": "Проект Федерального закона N 37810-9\"О внесении изменений в Бюджетный кодекс Российской Федерации\"(ред., внесенная в ГД ФС РФ, текст по состоянию на 18.11.2026)",
+   "url": "https://www.consultant.ru/law/review/209890777.html#utm_campaign=rss_zw&utm_source=rss_reader&utm_medium=rss",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_bills",
+   "date": "2026-11-27",
+   "title": "Проект Федерального закона N 38693-9\"О внесении изменений в части первую и вторую Налогового кодекса Российской Федерации и статью 33.4 Федерального закона \"Об обязательном пенсионном страховании в Российской Федерации\"(ред., внесенная в ГД ФС РФ, текст по состоянию на 19.11.2026)",
+   "url": "https://www.consultant.ru/law/review/209890775.html#utm_campaign=rss_zw&utm_source=rss_reader&utm_medium=rss",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_bills",
+   "date": "2026-11-27",
+   "title": "Проект Федерального закона N 41513-9\"О внесении изменения в статью 34 Закона Российской Федерации \"О государственных гарантиях и компенсациях для лиц, работающих и проживающих в районах Крайнего Севера и приравненных к ним местностях\" и признании утратившими силу отдельных положений законодательных ",
+   "url": "https://www.consultant.ru/law/review/209890764.html#utm_campaign=rss_zw&utm_source=rss_reader&utm_medium=rss",
+   "rubric": "",
+   "segments": [
+    "podderzhka"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_bills",
+   "date": "2026-11-27",
+   "title": "Проект Федерального закона N 1342002-8\"О внесении изменений в Федеральный закон \"Об исполнительном производстве\"(ред., принятая ГД ФС РФ в I чтении 18.11.2026)",
+   "url": "https://www.consultant.ru/law/review/209890754.html#utm_campaign=rss_zw&utm_source=rss_reader&utm_medium=rss",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_bills",
+   "date": "2026-11-27",
+   "title": "Проект Федерального закона N 70-9\"О внесении изменения в статью 61.1 Бюджетного кодекса Российской Федерации\"(ред., принятая ГД ФС РФ в I чтении 24.11.2026)",
+   "url": "https://www.consultant.ru/law/review/209890753.html#utm_campaign=rss_zw&utm_source=rss_reader&utm_medium=rss",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_bills",
+   "date": "2026-11-27",
+   "title": "Проект Федерального закона N 12840-9\"О внесении изменения в статью 16 Федерального закона \"Об индивидуальном (персонифицированном) учете в системах обязательного пенсионного страхования и обязательного социального страхования\"(ред., принятая ГД ФС РФ в I чтении 18.11.2026)",
+   "url": "https://www.consultant.ru/law/review/209890746.html#utm_campaign=rss_zw&utm_source=rss_reader&utm_medium=rss",
+   "rubric": "",
+   "segments": [
+    "trud"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_bills",
+   "date": "2026-11-27",
+   "title": "Проект Федерального закона N 1324174-8\"О внесении изменений в Федеральный закон \"О таможенном регулировании в Российской Федерации и о внесении изменений в отдельные законодательные акты Российской Федерации\"(ред., принятая ГД ФС РФ в I чтении 17.11.2026)",
+   "url": "https://www.consultant.ru/law/review/209890745.html#utm_campaign=rss_zw&utm_source=rss_reader&utm_medium=rss",
+   "rubric": "",
+   "segments": [
+    "vneshtorg"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_bills",
+   "date": "2026-11-27",
+   "title": "Проект Федерального закона N 19046-9\"Об особенностях формирования имущества закрытого паевого инвестиционного фонда, используемого для оказания финансовой поддержки субъектам деятельности в сфере промышленности, и о внесении изменений в отдельные законодательные акты Российской Федерации\"(ред., прин",
+   "url": "https://www.consultant.ru/law/review/209890744.html#utm_campaign=rss_zw&utm_source=rss_reader&utm_medium=rss",
+   "rubric": "",
+   "segments": [
+    "podderzhka"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_bills",
+   "date": "2026-11-27",
+   "title": "Проект Федерального закона N 1336581-8\"О внесении изменений в статью 78.3 Бюджетного кодекса Российской Федерации\"(ред., принятая ГД ФС РФ в I чтении 18.11.2026)",
+   "url": "https://www.consultant.ru/law/review/209890742.html#utm_campaign=rss_zw&utm_source=rss_reader&utm_medium=rss",
+   "rubric": "",
+   "segments": [
+    "byudzhet",
+    "podderzhka"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_bills",
+   "date": "2026-11-27",
+   "title": "Проект Федерального закона N 1342678-8\"О внесении изменений в статьи 284 и 427 части второй Налогового кодекса Российской Федерации\"(ред., принятая ГД ФС РФ в I чтении 18.11.2026)",
+   "url": "https://www.consultant.ru/law/review/209890741.html#utm_campaign=rss_zw&utm_source=rss_reader&utm_medium=rss",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_bills",
+   "date": "2026-11-27",
+   "title": "Проект Федерального закона N 1346902-8\"О внесении изменений в статью 8 Федерального закона \"О государственном оборонном заказе\" и статью 36 Федерального закона \"О таможенном регулировании в Российской Федерации и о внесении изменений в отдельные законодательные акты Российской Федерации\"(ред., приня",
+   "url": "https://www.consultant.ru/law/review/209890738.html#utm_campaign=rss_zw&utm_source=rss_reader&utm_medium=rss",
+   "rubric": "",
+   "segments": [
+    "nalogi",
+    "vneshtorg"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_bills",
+   "date": "2026-11-27",
+   "title": "Проект Федерального закона N 33897-9\"О внесении изменений в статью 18 Федерального закона \"О внесении изменений в отдельные законодательные акты Российской Федерации\" и статью 31 Федерального закона \"О внесении изменений в отдельные законодательные акты Российской Федерации и приостановлении действи",
+   "url": "https://www.consultant.ru/law/review/209890736.html#utm_campaign=rss_zw&utm_source=rss_reader&utm_medium=rss",
+   "rubric": "",
+   "segments": [
+    "vneshtorg"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cbr_press",
+   "date": "2026-11-27",
+   "title": "Результаты мониторинга максимальных процентных ставок кредитных организаций (27.11.2026)",
+   "url": "https://www.cbr.ru/press/PR/?file=639313833655037811BANK_SECTOR.htm",
+   "rubric": "",
+   "segments": [
+    "finansirovanie"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-26",
+   "title": "Мишустин: ненефтегазовые доходы бюджета РФ в 4,5 раза превысили нефтегазовые",
+   "url": "https://www.vedomosti.ru/economics/news/2026/11/26/1415678-neneftegazovie-dohodi-byudzheta",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-26",
+   "title": "ФНС предупредила россиян о бесполезности принципа «моя хата с краю» в ОАЭ",
+   "url": "https://www.vedomosti.ru/economics/news/2026/11/26/1415677-o-bespoleznosti-printsipa",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-26",
+   "title": "ФНС: число юрлиц сократилось примерно на 100 000 в 2026 году",
+   "url": "https://www.vedomosti.ru/economics/news/2026/11/26/1415551-fns-chislo",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "minfin",
+   "date": "2026-11-26",
+   "title": "На Дальнем Востоке и в Арктике действуют почти 400 тыс. МСП",
+   "url": "https://minfin.gov.ru/ru/press-center/?id_4=40785",
+   "rubric": "",
+   "segments": [
+    "podderzhka"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cbr_events",
+   "date": "2026-11-26",
+   "title": "Инфляционные ожидания населения в ноябре повысились, а ценовые ожидания предприятий снизились",
+   "url": "https://www.cbr.ru/press/event/?id=33012",
+   "rubric": "",
+   "segments": [
+    "dkp"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-25",
+   "title": "Силуанов: основным приоритетом ФНС является «обеление» экономики",
+   "url": "https://www.vedomosti.ru/economics/news/2026/11/25/1415383-prioritetom-fns",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-25",
+   "title": "Силуанов: Минфин сократит заимствования в IV квартале из-за допдоходов",
+   "url": "https://www.vedomosti.ru/economics/news/2026/11/25/1415230-sokratit-zaimstvovaniya",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-25",
+   "title": "Минфин предложил повысить пошлину на деликатесы с 1 января 2027 года",
+   "url": "https://www.vedomosti.ru/economics/news/2026/11/25/1415192-minfin-predlozhil",
+   "rubric": "",
+   "segments": [
+    "vneshtorg"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-25",
+   "title": "Профильный комитет СФ поддержал закон о трехлетнем бюджете",
+   "url": "https://www.vedomosti.ru/economics/news/2026/11/25/1415128-komitet-sf-podderzhal",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-25",
+   "title": "Минфин будет жестче контролировать займы для покрытия дефицита бюджета",
+   "url": "https://www.vedomosti.ru/economics/news/2026/11/25/1415094-minfin-budet-zhestche",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-25",
+   "title": "Силуанов: бюджет должен быть готов к снижению цен на нефть",
+   "url": "https://www.vedomosti.ru/economics/news/2026/11/25/1415093-dolzhen-gotov",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-25",
+   "title": "Регионы зафиксировали профицит бюджета за девять месяцев",
+   "url": "https://www.vedomosti.ru/economics/articles/2026/11/25/1415011-regioni-zafiksirovali-profitsit-byudzheta",
+   "rubric": "",
+   "segments": [
+    "byudzhet",
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-25",
+   "title": "Сазанов: Минфин не ставит в повестку вопрос о введении акциза на импорт стали",
+   "url": "https://www.vedomosti.ru/business/news/2026/11/25/1415185-sazanov-minfin",
+   "rubric": "",
+   "segments": [
+    "nalogi",
+    "vneshtorg"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "minfin",
+   "date": "2026-11-25",
+   "title": "Евгений Домбровский: Бюджетная устойчивость – основа экономической стабильности в условиях глобальной неопределенности",
+   "url": "https://minfin.gov.ru/ru/press-center/?id_4=40784",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "minfin",
+   "date": "2026-11-25",
+   "title": "Антон Силуанов обозначил ключевые задачи ФНС России на ближайшую перспективу",
+   "url": "https://minfin.gov.ru/ru/press-center/?id_4=40781",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cbr_events",
+   "date": "2026-11-25",
+   "title": "В октябре корпоративное кредитование значительно ускорилось, а ипотека замедлилась",
+   "url": "https://www.cbr.ru/press/event/?id=33011",
+   "rubric": "",
+   "segments": [
+    "finansirovanie"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cbr_events",
+   "date": "2026-11-25",
+   "title": "Банк России планирует расширить охват данных при расчете курсов валют к рублю",
+   "url": "https://www.cbr.ru/press/event/?id=33010",
+   "rubric": "",
+   "segments": [
+    "dkp"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-24",
+   "title": "Госдума обязала ЦБ сообщать ФНС о гражданах с доходами в виде переводов",
+   "url": "https://www.vedomosti.ru/economics/news/2026/11/24/1414774-dannie-o-grazhdanah",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-24",
+   "title": "Госдума приняла закон о повышении НДФЛ на пассивные доходы граждан",
+   "url": "https://www.vedomosti.ru/economics/news/2026/11/24/1414754-o-povishenii-ndfl",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-24",
+   "title": "Госдума приняла закон о повышении налогового вычета для «Газпрома»",
+   "url": "https://www.vedomosti.ru/economics/news/2026/11/24/1414752-o-povishenii-vicheta",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-24",
+   "title": "Силуанов назвал принятый Госдумой бюджет «непростым»",
+   "url": "https://www.vedomosti.ru/economics/news/2026/11/24/1414737-byudzhet-neprostim",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-24",
+   "title": "Госдума приняла федеральный бюджет на три года",
+   "url": "https://www.vedomosti.ru/economics/news/2026/11/24/1414726-prinyala-proekt-byudzheta",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-24",
+   "title": "«Единая Россия» поддержит федеральный бюджет в третьем чтении",
+   "url": "https://www.vedomosti.ru/economics/news/2026/11/24/1414670-edinaya-rossiya-podderzhit",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-24",
+   "title": "Экономисты назвали основные сценарии интеграции России в мировую экономику",
+   "url": "https://www.vedomosti.ru/economics/articles/2026/11/24/1414546-stsenarii-integratsii-rossii",
+   "rubric": "",
+   "segments": [
+    "vneshtorg"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "minfin",
+   "date": "2026-11-24",
+   "title": "Госдума одобрила закон о федеральном бюджете 2027-2029 в третьем чтении",
+   "url": "https://minfin.gov.ru/ru/press-center/?id_4=40780",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "minfin",
+   "date": "2026-11-24",
+   "title": "Владимир Колычев: Сбалансированная бюджетная политика создает условия для экономического роста и инвестиций",
+   "url": "https://minfin.gov.ru/ru/press-center/?id_4=40778",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-23",
+   "title": "ФНС: новая система взыскания долгов принесла бюджету 60 млрд рублей",
+   "url": "https://www.vedomosti.ru/economics/news/2026/11/23/1414313-novaya-sistema-vziskaniya",
+   "rubric": "",
+   "segments": [
+    "byudzhet",
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-23",
+   "title": "Глава ФНС: объем налоговых поступлений в бюджет вырос на 11% за 10 месяцев",
+   "url": "https://www.vedomosti.ru/economics/news/2026/11/23/1414304-glava-fns-obem",
+   "rubric": "",
+   "segments": [
+    "byudzhet",
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-23",
+   "title": "На строительство паромов для Калининграда направят почти 50 млрд рублей",
+   "url": "https://www.vedomosti.ru/economics/news/2026/11/23/1414205-paromov-dlya-kaliningrada",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-23",
+   "title": "Цифровизация, долги и НДС: глава ФНС рассказал о росте поступлений в бюджет",
+   "url": "https://www.vedomosti.ru/economics/articles/2026/11/23/1414385-roste-postuplenii",
+   "rubric": "",
+   "segments": [
+    "byudzhet",
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-23",
+   "title": "Самозанятые просят кабмин разделить трудовые отношения и платформенную занятость",
+   "url": "https://www.vedomosti.ru/economics/articles/2026/11/23/1414103-samozanyatie-prosyat-kabmin",
+   "rubric": "",
+   "segments": [
+    "nalogi",
+    "trud"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-21",
+   "title": "На пути к общему рынку: история и устройство ЕАЭС",
+   "url": "https://www.vedomosti.ru/spravka/istoriya-eaes",
+   "rubric": "",
+   "segments": [
+    "vneshtorg"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-11-21",
+   "title": "<Информация> ФНС России \"ФНС России разъясняет, как рассчитывается НДФЛ по двум группам доходов в налоговых уведомлениях за 2025 год\"",
+   "url": "https://www.consultant.ru/document/cons_doc_LAW_549305/",
+   "rubric": "НАЛОГИ, СБОРЫ И ДРУГИЕ ОБЯЗАТЕЛЬНЫЕ ПЛАТЕЖИ",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-11-21",
+   "title": "\"Протокол о внесении изменений в Договор между Российской Федерацией и Республикой Беларусь об общих принципах налогообложения по косвенным налогам от 3 октября 2022 года\" (Подписан в г. Москве 16.07.2026)",
+   "url": "https://www.consultant.ru/document/cons_doc_LAW_549286/",
+   "rubric": "НАЛОГИ, СБОРЫ И ДРУГИЕ ОБЯЗАТЕЛЬНЫЕ ПЛАТЕЖИ",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-11-21",
+   "title": "<Информация> ФНС России \"Как отражаются наименования ООО на китайском языке в ЕГРЮЛ\"",
+   "url": "https://www.consultant.ru/document/cons_doc_LAW_549210/",
+   "rubric": "ГРАЖДАНСКОЕ ПРАВО",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-11-21",
+   "title": "\"Методические рекомендации Банка России по усилению внимания кредитных организаций к операциям клиентов, содержащим признаки нелегальной деятельности на финансовом рынке\" (утв. Банком России 16.11.2026 N 7-МР)",
+   "url": "https://www.consultant.ru/document/cons_doc_LAW_549208/",
+   "rubric": "БАНКОВСКОЕ ДЕЛО",
+   "segments": [
+    "finansirovanie"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-11-21",
+   "title": "<Информация> Минэкономразвития России \"О средних за истекший налоговый период ценах на соответствующие виды углеводородного сырья, добытые на новом морском месторождении углеводородного сырья, за период с 1 по 31 октября 2026 года\"",
+   "url": "https://www.consultant.ru/document/cons_doc_LAW_549038/",
+   "rubric": "НАЛОГИ, СБОРЫ И ДРУГИЕ ОБЯЗАТЕЛЬНЫЕ ПЛАТЕЖИ",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-11-21",
+   "title": "Проект Федерального закона N 617-9 \"О внесении изменений в части первую и вторую Налогового кодекса Российской Федерации и отдельные законодательные акты Российской Федерации и признании утратившей силу части 5 статьи 5 Федерального закона \"О внесении изменений в отдельные законодательные акты Росси",
+   "url": "https://storage.consultant.ru/site20/202611/20/pr_fz_201126-617.rtf",
+   "rubric": "НАЛОГИ, СБОРЫ И ДРУГИЕ ОБЯЗАТЕЛЬНЫЕ ПЛАТЕЖИ",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-11-21",
+   "title": "Проект Федерального закона N 618-9 \"О налоге на сверхдоходы) (ред., принятая ГД ФС РФ во II чтении)",
+   "url": "https://storage.consultant.ru/site20/202611/19/pr_fz_191126-618.rtf",
+   "rubric": "НАЛОГИ, СБОРЫ И ДРУГИЕ ОБЯЗАТЕЛЬНЫЕ ПЛАТЕЖИ",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-11-21",
+   "title": "Проект Федерального закона N 617-9 \"О внесении изменений в части первую и вторую Налогового кодекса Российской Федерации и отдельные законодательные акты Российской Федерации\" (в части реализации отдельных положений основных направлений налоговой политики) (текст ко второму чтению)",
+   "url": "https://storage.consultant.ru/site20/202611/17/pr_fz_171126-617.rtf",
+   "rubric": "НАЛОГИ, СБОРЫ И ДРУГИЕ ОБЯЗАТЕЛЬНЫЕ ПЛАТЕЖИ",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-11-21",
+   "title": "Проект Федерального закона N 619-9 \"О внесении изменений в отдельные законодательные акты Российской Федерации, приостановлении действия отдельных положений законодательных актов Российской Федерации, признании утратившими силу отдельных положений законодательных актов Российской Федерации и об уста",
+   "url": "https://storage.consultant.ru/site20/202611/16/pr_fz_161126-619.rtf",
+   "rubric": "ФИНАНСЫ. БЮДЖЕТ",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-20",
+   "title": "Как проходило второе чтение комплексных поправок в Налоговый кодекс",
+   "url": "https://www.vedomosti.ru/economics/articles/2026/11/20/1413528-kak-prohodilo-vtoroe-chtenie-popravok-v-nalogovii-kodeks",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "minfin",
+   "date": "2026-11-20",
+   "title": "Результатами инициативного бюджетирования пользуется более трети населения России",
+   "url": "https://minfin.gov.ru/ru/press-center/?id_4=40773",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "minfin",
+   "date": "2026-11-20",
+   "title": "Минфин России исполнил обязательства по выплате купонного дохода по еврооблигациям",
+   "url": "https://minfin.gov.ru/ru/press-center/?id_4=40772",
+   "rubric": "",
+   "segments": [
+    "finansirovanie"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_bills",
+   "date": "2026-11-20",
+   "title": "Проект Федерального закона\"О внесении изменений в часть вторую Налогового кодекса Российской Федерации и статью 3 Федерального закона \"О внесении изменений в главу 21 части второй Налогового кодекса Российской Федерации и о приостановлении действия абзаца третьего подпункта 7 пункта 2 статьи 149 час",
+   "url": "https://www.consultant.ru/law/review/209883724.html#utm_campaign=rss_zw&utm_source=rss_reader&utm_medium=rss",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_bills",
+   "date": "2026-11-20",
+   "title": "Проект Федерального закона\"О внесении изменений в статьи 51 и 241 Бюджетного кодекса Российской Федерации\"(подготовлен Минпромторгом России, ID проекта 02/04/11-26/00172916)(не внесен в ГД ФС РФ, текст по состоянию на 17.11.2026)",
+   "url": "https://www.consultant.ru/law/review/209883723.html#utm_campaign=rss_zw&utm_source=rss_reader&utm_medium=rss",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_bills",
+   "date": "2026-11-20",
+   "title": "Проект Федерального закона\"О внесении изменений в статью 4 Федерального закона \"О внесении изменений в Федеральный закон \"О валютном регулировании и валютном контроле\", Федеральный закон \"Об основах государственного регулирования внешнеторговой деятельности\" и признании утратившей силу части 3 стать",
+   "url": "https://www.consultant.ru/law/review/209883722.html#utm_campaign=rss_zw&utm_source=rss_reader&utm_medium=rss",
+   "rubric": "",
+   "segments": [
+    "vneshtorg"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_bills",
+   "date": "2026-11-20",
+   "title": "Проект Федерального закона N 31544-9\"О внесении изменений в Трудовой кодекс Российской Федерации\"(ред., внесенная в ГД ФС РФ, текст по состоянию на 10.11.2026)",
+   "url": "https://www.consultant.ru/law/review/209883718.html#utm_campaign=rss_zw&utm_source=rss_reader&utm_medium=rss",
+   "rubric": "",
+   "segments": [
+    "trud"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_bills",
+   "date": "2026-11-20",
+   "title": "Проект Федерального закона N 33749-9\"О внесении изменения в статью 2 Федерального закона \"О внесении изменений в статьи 162 и 264 части второй Налогового кодекса Российской Федерации\"(ред., внесенная в ГД ФС РФ, текст по состоянию на 12.11.2026)",
+   "url": "https://www.consultant.ru/law/review/209883710.html#utm_campaign=rss_zw&utm_source=rss_reader&utm_medium=rss",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_bills",
+   "date": "2026-11-20",
+   "title": "Проект Федерального закона N 12837-9\"О внесении изменений в Федеральный закон \"Об обращении лекарственных средств\"(ред., принятая ГД ФС РФ в I чтении 18.11.2026)",
+   "url": "https://www.consultant.ru/law/review/209883695.html#utm_campaign=rss_zw&utm_source=rss_reader&utm_medium=rss",
+   "rubric": "",
+   "segments": [
+    "vneshtorg"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_bills",
+   "date": "2026-11-20",
+   "title": "Проект Федерального закона N 1336438-8\"О внесении изменений в Федеральный закон \"О геодезии, картографии и пространственных данных и о внесении изменений в отдельные законодательные акты Российской Федерации\"(ред., принятая ГД ФС РФ в I чтении 11.11.2026)",
+   "url": "https://www.consultant.ru/law/review/209883691.html#utm_campaign=rss_zw&utm_source=rss_reader&utm_medium=rss",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_bills",
+   "date": "2026-11-20",
+   "title": "Проект Федерального закона N 1523-9\"О внесении изменений в статью 217.1 части второй Налогового кодекса Российской Федерации\"(ред., принятая ГД ФС РФ в I чтении 18.11.2026)",
+   "url": "https://www.consultant.ru/law/review/209883686.html#utm_campaign=rss_zw&utm_source=rss_reader&utm_medium=rss",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_bills",
+   "date": "2026-11-20",
+   "title": "Проект Федерального закона N 32167-9\"О внесении изменений в Федеральный закон \"О контрактной системе в сфере закупок товаров, работ, услуг для обеспечения государственных и муниципальных нужд\" и отдельные законодательные акты Российской Федерации\"(ред., принятая ГД ФС РФ в I чтении 17.11.2026)",
+   "url": "https://www.consultant.ru/law/review/209883682.html#utm_campaign=rss_zw&utm_source=rss_reader&utm_medium=rss",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-19",
+   "title": "Право регионов устанавливать пониженные ставки УСН будет ограничено",
+   "url": "https://www.vedomosti.ru/economics/articles/2026/11/19/1413529-pravo-regionov-ustanavlivat",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-19",
+   "title": "Госдума приняла проект федерального бюджета во втором чтении",
+   "url": "https://www.vedomosti.ru/economics/articles/2026/11/19/1413373-proekt-byudzheta",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "minfin",
+   "date": "2026-11-19",
+   "title": "Госдума приняла во втором чтении проект поправок в Налоговый кодекс",
+   "url": "https://minfin.gov.ru/ru/press-center/?id_4=40768",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "minfin",
+   "date": "2026-11-19",
+   "title": "Проект федерального бюджета на 2027-2029 годы принят Госдумой во втором чтении",
+   "url": "https://minfin.gov.ru/ru/press-center/?id_4=40767",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cbr_events",
+   "date": "2026-11-19",
+   "title": "Корпоративное кредитование в 2026 году росло быстрее ожиданий, и прогноз по итогам года повышен",
+   "url": "https://www.cbr.ru/press/event/?id=33002",
+   "rubric": "",
+   "segments": [
+    "finansirovanie"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-18",
+   "title": "Правительство спишет часть задолженностей по бюджетным кредитам 23 регионам",
+   "url": "https://www.vedomosti.ru/economics/news/2026/11/18/1413041-zadolzhennostei-po-kreditam",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-18",
+   "title": "Почему кабмин отказался от передачи налогового контроля маркетплейсам",
+   "url": "https://www.vedomosti.ru/economics/articles/2026/11/18/1412726-kabmin-otkazalsya-ot-peredachi",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "minfin",
+   "date": "2026-11-18",
+   "title": "Госдума поддержала в первом чтении законопроект, направленный на дальнейшую цифровизацию бюджетных процедур",
+   "url": "https://minfin.gov.ru/ru/press-center/?id_4=40763",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "minfin",
+   "date": "2026-11-18",
+   "title": "Мишустин: РЭЦ довел сумму экспортных контрактов до 130 млрд рублей",
+   "url": "https://minfin.gov.ru/ru/press-center/?id_4=40760",
+   "rubric": "",
+   "segments": [
+    "vneshtorg"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "gov_docs",
+   "date": "2026-11-18",
+   "title": "Правительство утвердило решение о списании части задолженности по бюджетным кредитам ещё 23 регионам",
+   "url": "http://government.ru/docs/60484/",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cbr_events",
+   "date": "2026-11-18",
+   "title": "Пилотирование офлайн-платежей, новые смарт-контракты и операции в цифровых рублях: планы Банка России",
+   "url": "https://www.cbr.ru/press/event/?id=32996",
+   "rubric": "",
+   "segments": [
+    "finansirovanie"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-17",
+   "title": "Правительство одобрило законопроект о защите интересов МСП при госзакупках",
+   "url": "https://www.vedomosti.ru/economics/articles/2026/11/17/1300365-pravitelstvo-odobrilo-zakonoproekt",
+   "rubric": "",
+   "segments": [
+    "byudzhet",
+    "podderzhka"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-17",
+   "title": "Бизнес защитят от уголовных дел при реструктуризации налоговых долгов",
+   "url": "https://www.vedomosti.ru/economics/articles/2026/11/17/1292783-biznes-zaschityat-ot-ugolovnih-del",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "minfin",
+   "date": "2026-11-17",
+   "title": "Минфин России продолжает диалог с профессиональными участниками рынка ценных бумаг",
+   "url": "https://minfin.gov.ru/ru/press-center/?id_4=40758",
+   "rubric": "",
+   "segments": [
+    "finansirovanie"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "minfin",
+   "date": "2026-11-17",
+   "title": "Расходы бюджета на социальную политику составят более 6,6 трлн рублей ежегодно",
+   "url": "https://minfin.gov.ru/ru/press-center/?id_4=40757",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "minfin",
+   "date": "2026-11-16",
+   "title": "Профильный комитет Госдумы одобрил поправки ко второму чтению бюджетоопределяющих законов",
+   "url": "https://minfin.gov.ru/ru/press-center/?id_4=40753",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "gov_docs",
+   "date": "2026-11-16",
+   "title": "Правительство утвердило постановление о создании территории опережающего развития «Колыма»",
+   "url": "http://government.ru/docs/60456/",
+   "rubric": "",
+   "segments": [
+    "podderzhka"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-15",
+   "title": "Из налога на сверхдоходы могут исключить добычу некоторых полезных ископаемых",
+   "url": "https://www.vedomosti.ru/economics/news/2026/11/15/1245475-mogut-isklyuchit-dobichu-nekotorih",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-14",
+   "title": "МИД: Россия повышает пошлины в ответ на европейские санкции",
+   "url": "https://www.vedomosti.ru/economics/news/2026/11/14/1245370-rossiya-povishaet",
+   "rubric": "",
+   "segments": [
+    "vneshtorg"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "minfin",
+   "date": "2026-11-14",
+   "title": "В поправках Правительства ко второму чтению закона о федеральном бюджете распределены 97% межбюджетных трансфертов регионам",
+   "url": "https://minfin.gov.ru/ru/press-center/?id_4=40752",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-11-14",
+   "title": "<Информация> ФТС России \"О постановлении Правительства Российской Федерации от 9 ноября 2026 г. N 1475\"",
+   "url": "https://www.consultant.ru/document/cons_doc_LAW_548888/",
+   "rubric": "ТРАНСПОРТ",
+   "segments": [
+    "vneshtorg"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-11-14",
+   "title": "<Информация> ФНС России \"Как рассчитывается НДФЛ по доходам от выигрышей в азартных играх, проводимых в казино и залах игровых автоматов, и по операциям с ценными бумагами\"",
+   "url": "https://www.consultant.ru/document/cons_doc_LAW_548880/",
+   "rubric": "НАЛОГИ, СБОРЫ И ДРУГИЕ ОБЯЗАТЕЛЬНЫЕ ПЛАТЕЖИ",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-11-14",
+   "title": "<Информация> Минфина России \"Правительство уточнило порядок оказания мер поддержки предпринимателей, пострадавших из-за атак на инфраструктуру маркетплейсов\"",
+   "url": "https://www.consultant.ru/document/cons_doc_LAW_548859/",
+   "rubric": "НАЛОГИ, СБОРЫ И ДРУГИЕ ОБЯЗАТЕЛЬНЫЕ ПЛАТЕЖИ",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-11-14",
+   "title": "Информация Минэкономразвития России <Об установлении коэффициентов-дефляторов на 2027 год>",
+   "url": "https://www.consultant.ru/document/cons_doc_LAW_548778/",
+   "rubric": "НАЛОГИ, СБОРЫ И ДРУГИЕ ОБЯЗАТЕЛЬНЫЕ ПЛАТЕЖИ",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-13",
+   "title": "Банкам дадут время на донастройку систем прогрессивного налогообложения вкладов",
+   "url": "https://www.vedomosti.ru/economics/news/2026/11/13/1245134-uderzhivat-s-protsentov",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-13",
+   "title": "Дефицит бюджета США в октябре вырос почти в 15 раз",
+   "url": "https://www.vedomosti.ru/economics/news/2026/11/13/1245051-defitsit-byudzheta",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-13",
+   "title": "Как бизнес оценивает предложения кабмина по доработке НК и проекта бюджета",
+   "url": "https://www.vedomosti.ru/economics/articles/2026/11/13/1244988-kak-biznes-otsenivaet-predlozheniya-kabmina",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_bills",
+   "date": "2026-11-13",
+   "title": "Проект Федерального закона N 25877-9\"О внесении изменений в статью 219 части второй Налогового кодекса Российской Федерации\"(ред., внесенная в ГД ФС РФ, текст по состоянию на 03.11.2026)",
+   "url": "https://www.consultant.ru/law/review/209875920.html#utm_campaign=rss_zw&utm_source=rss_reader&utm_medium=rss",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_bills",
+   "date": "2026-11-13",
+   "title": "Проект Федерального закона N 26560-9\"О внесении изменений в статью 46 Бюджетного кодекса Российской Федерации\"(ред., внесенная в ГД ФС РФ, текст по состоянию на 05.11.2026)",
+   "url": "https://www.consultant.ru/law/review/209875917.html#utm_campaign=rss_zw&utm_source=rss_reader&utm_medium=rss",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_bills",
+   "date": "2026-11-13",
+   "title": "Проект Федерального закона N 27227-9\"О внесении изменений в часть вторую Налогового кодекса Российской Федерации\"(ред., внесенная в ГД ФС РФ, текст по состоянию на 05.11.2026)",
+   "url": "https://www.consultant.ru/law/review/209875915.html#utm_campaign=rss_zw&utm_source=rss_reader&utm_medium=rss",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_bills",
+   "date": "2026-11-13",
+   "title": "Проект Федерального закона N 27273-9\"О внесении изменения в статью 346.38 части второй Налогового кодекса Российской Федерации\"(ред., внесенная в ГД ФС РФ, текст по состоянию на 05.11.2026)",
+   "url": "https://www.consultant.ru/law/review/209875913.html#utm_campaign=rss_zw&utm_source=rss_reader&utm_medium=rss",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_bills",
+   "date": "2026-11-13",
+   "title": "Проект Федерального закона N 1265998-8\"О внесении изменений в статьи 4 и 6 Федерального закона \"Об Особой экономической зоне в Калининградской области и о внесении изменений в некоторые законодательные акты Российской Федерации\"(ред., принятая ГД ФС РФ в I чтении 10.11.2026)",
+   "url": "https://www.consultant.ru/law/review/209875905.html#utm_campaign=rss_zw&utm_source=rss_reader&utm_medium=rss",
+   "rubric": "",
+   "segments": [
+    "podderzhka",
+    "vneshtorg"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-12",
+   "title": "Набиуллина назвала льготное кредитование одной из причин высокой ключевой ставки",
+   "url": "https://www.vedomosti.ru/economics/news/2026/11/12/1244768-lgotnoe-kreditovanie",
+   "rubric": "",
+   "segments": [
+    "dkp",
+    "podderzhka"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-12",
+   "title": "«Единая Россия» предложила увеличить расходы бюджета на соцпрограммы",
+   "url": "https://www.vedomosti.ru/economics/news/2026/11/12/1244692-rashodi-sotsprogrammi",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-12",
+   "title": "Что правительство предложило доработать в налоговом законопроекте",
+   "url": "https://www.vedomosti.ru/economics/articles/2026/11/12/1244913-predlozhilo-dorabotat",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-12",
+   "title": "Правительство одобрило перераспределение в проекте бюджета 8,7 трлн рублей",
+   "url": "https://www.vedomosti.ru/economics/articles/2026/11/12/1244899-pereraspredelenie-v-byudzhete",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-12",
+   "title": "Что сказала Набиуллина о тупике льготных кредитов и причинах высокой ставки",
+   "url": "https://www.vedomosti.ru/economics/articles/2026/11/12/1244774-o-tupike-lgotnih-kreditov",
+   "rubric": "",
+   "segments": [
+    "podderzhka"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-12",
+   "title": "Бизнес назвал значимые стимулы не уходить в тень после роста налогов",
+   "url": "https://www.vedomosti.ru/economics/articles/2026/11/12/1244626-biznes-nazval-znachimie-stimuli",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "minfin",
+   "date": "2026-11-12",
+   "title": "Правительство одобрило ко второму чтению поправки в бюджетный пакет",
+   "url": "https://minfin.gov.ru/ru/press-center/?id_4=40747",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "gov_docs",
+   "date": "2026-11-12",
+   "title": "Правительство дополнительно выделило около 50 млрд рублей на субсидирование льготных кредитов для сельхозпроизводителей и жителей сельских территорий",
+   "url": "http://government.ru/docs/60431/",
+   "rubric": "",
+   "segments": [
+    "podderzhka"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "gov_docs",
+   "date": "2026-11-12",
+   "title": "Правительство направит свыше 250 млн рублей на субсидирование программы льготного кредитования экспортёров",
+   "url": "http://government.ru/docs/60430/",
+   "rubric": "",
+   "segments": [
+    "podderzhka",
+    "vneshtorg"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cbr_events",
+   "date": "2026-11-12",
+   "title": "Выступление Эльвиры Набиуллиной на пленарном заседании Государственной Думы по Основным направлениям единой государственной денежно-кредитной политики на 2027-2029 годы",
+   "url": "https://www.cbr.ru/press/event/?id=32976",
+   "rubric": "",
+   "segments": [
+    "dkp"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-11",
+   "title": "Медведев: работа над бюджетом России вступила в завершающую стадию",
+   "url": "https://www.vedomosti.ru/economics/news/2026/11/11/1244609-rabota-nad-byudzhetom",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-11",
+   "title": "Бюджет вернулся к дефициту в октябре после двух профицитных месяцев",
+   "url": "https://www.vedomosti.ru/economics/articles/2026/11/11/1244256-byudzhet-vernulsya-k-defitsitu",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cbr_press",
+   "date": "2026-11-11",
+   "title": "Результаты мониторинга максимальных процентных ставок кредитных организаций (11.11.2026)",
+   "url": "https://www.cbr.ru/press/PR/?file=639300094094201108BANK_SECTOR.htm",
+   "rubric": "",
+   "segments": [
+    "finansirovanie"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cbr_press",
+   "date": "2026-11-11",
+   "title": "Установлены факты манипулирования рынком ценных бумаг лицом, действующим в собственных интересах с использованием брокерских счетов своих доверителей (11.11.2026)",
+   "url": "https://www.cbr.ru/press/PR/?file=639299950160247890PNP.htm",
+   "rubric": "",
+   "segments": [
+    "finansirovanie",
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cbr_events",
+   "date": "2026-11-11",
+   "title": "Денежно-кредитные условия в сентябре – октябре оставались умеренно жесткими",
+   "url": "https://www.cbr.ru/press/event/?id=32973",
+   "rubric": "",
+   "segments": [
+    "dkp"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-10",
+   "title": "Дефицит бюджета за 10 месяцев составил 5,2 трлн рублей",
+   "url": "https://www.vedomosti.ru/economics/news/2026/11/10/1244181-defitsit-byudzheta",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-10",
+   "title": "Север требует вложений",
+   "url": "https://www.vedomosti.ru/economics/columns/2026/11/10/1243882-sever-trebuet-vlozhenii",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "minfin",
+   "date": "2026-11-10",
+   "title": "Предварительная оценка исполнения федерального бюджета за январь-октябрь 2026 года",
+   "url": "https://minfin.gov.ru/ru/press-center/?id_4=40744",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "minfin",
+   "date": "2026-11-10",
+   "title": "Исполнение расходов федерального бюджета на реализацию национальных проектов",
+   "url": "https://minfin.gov.ru/ru/press-center/?id_4=40743",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-09",
+   "title": "ФНБ России вырос на 70,7 млрд рублей в октябре",
+   "url": "https://www.vedomosti.ru/economics/news/2026/11/09/1243812-fnb-viros",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-09",
+   "title": "Мишустин распорядился списать долги по бюджетным кредитам семи регионам",
+   "url": "https://www.vedomosti.ru/economics/news/2026/11/09/1243770-spisat-dolgi-semi-regionam",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-09",
+   "title": "«Русская сталь» не поддержала налог на сверхдоходы железной руды",
+   "url": "https://www.vedomosti.ru/economics/news/2026/11/09/1243738-nalog-na-sverhdohodi",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-09",
+   "title": "В каких регионах мигрантам запретят работать таксистами и курьерами",
+   "url": "https://www.vedomosti.ru/economics/articles/2026/11/09/1243530-migrantam-zapretyat-rabotat",
+   "rubric": "",
+   "segments": [
+    "trud"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "minfin",
+   "date": "2026-11-09",
+   "title": "Срок владения изъятым жильем предлагается учитывать при продаже квартир для получения налоговой льготы",
+   "url": "https://minfin.gov.ru/ru/press-center/?id_4=40742",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "minfin",
+   "date": "2026-11-09",
+   "title": "Минфин продолжает цифровизацию процесса предоставления бюджетных субсидий",
+   "url": "https://minfin.gov.ru/ru/press-center/?id_4=40739",
+   "rubric": "",
+   "segments": [
+    "byudzhet",
+    "podderzhka"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "minfin",
+   "date": "2026-11-09",
+   "title": "Информационное сообщение о результатах размещения средств Фонда национального благосостояния",
+   "url": "https://minfin.gov.ru/ru/press-center/?id_4=40738",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "gov_docs",
+   "date": "2026-11-09",
+   "title": "Правительство списало часть задолженности по бюджетным кредитам ещё семи регионам",
+   "url": "http://government.ru/docs/60395/",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "gov_docs",
+   "date": "2026-11-09",
+   "title": "Правительство выделило 350 млн рублей на поддержку МСП в Крыму",
+   "url": "http://government.ru/docs/60391/",
+   "rubric": "",
+   "segments": [
+    "podderzhka"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cbr_events",
+   "date": "2026-11-09",
+   "title": "Выступление Эльвиры Набиуллиной на совместном заседании комитетов Госдумы по Основным направлениям единой государственной денежно-кредитной политики на 2027–2029 годы",
+   "url": "https://www.cbr.ru/press/event/?id=32967",
+   "rubric": "",
+   "segments": [
+    "dkp"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "gov_docs",
+   "date": "2026-11-08",
+   "title": "Правительство расширило границы территории опережающего развития в Хабаровском крае",
+   "url": "http://government.ru/docs/60387/",
+   "rubric": "",
+   "segments": [
+    "podderzhka"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-07",
+   "title": "Пекин пригрозил ответить на санкции США против китайских компаний",
+   "url": "https://www.vedomosti.ru/politics/news/2026/11/07/1243376-pekin-prigrozil",
+   "rubric": "",
+   "segments": [
+    "vneshtorg"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "gov_docs",
+   "date": "2026-11-07",
+   "title": "Правительство выделило дополнительное финансирование регионам на модернизацию центров занятости населения",
+   "url": "http://government.ru/docs/60386/",
+   "rubric": "",
+   "segments": [
+    "trud"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-11-07",
+   "title": "<Информация> ФНС России \"ФНС России напоминает, как рассчитывается НДФЛ с процентов по банковским вкладам\"",
+   "url": "https://www.consultant.ru/document/cons_doc_LAW_548498/",
+   "rubric": "НАЛОГИ, СБОРЫ И ДРУГИЕ ОБЯЗАТЕЛЬНЫЕ ПЛАТЕЖИ",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-11-07",
+   "title": "<Информация> СФР \"Работодателям необходимо подать заявление о компенсации расходов на предупредительные меры не позднее 16 ноября\"",
+   "url": "https://www.consultant.ru/document/cons_doc_LAW_548263/",
+   "rubric": "СТРАХОВАНИЕ",
+   "segments": [
+    "trud"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-11-07",
+   "title": "<Информация> ФНС России \"Минюст России утвердил изменения форматов фискальных документов\"",
+   "url": "https://www.consultant.ru/document/cons_doc_LAW_548212/",
+   "rubric": "ХОЗЯЙСТВЕННАЯ ДЕЯТЕЛЬНОСТЬ",
+   "segments": [
+    "nalogi",
+    "podderzhka"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-06",
+   "title": "Бюджет получил в октябре самые высокие нефтегазовые доходы за полтора года",
+   "url": "https://www.vedomosti.ru/economics/articles/2026/11/06/1243067-byudzhet-poluchil",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-11-06",
+   "title": "Распоряжение Правительства РФ от 06.11.2026 N 3224-р <О внесении изменений в перечень пунктов пропуска через государственную границу Российской Федерации, через которые иностранные граждане осуществляют въезд в Российскую Федерацию и выезд из Российской Федерации на основании единой электронной визы",
+   "url": "https://www.consultant.ru/document/cons_doc_LAW_548517/",
+   "rubric": "ОБОРОНА. БЕЗОПАСНОСТЬ И ОХРАНА ПРАВОПОРЯДКА",
+   "segments": [
+    "trud"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-11-06",
+   "title": "Приказ Минфина России от 06.11.2026 N 333 \"Об эмиссии облигаций федерального займа с постоянным купонным доходом дополнительного выпуска N 26218RMFS\"",
+   "url": "https://www.consultant.ru/document/cons_doc_LAW_548504/",
+   "rubric": "ЦЕННЫЕ БУМАГИ. РЫНОК ЦЕННЫХ БУМАГ",
+   "segments": [
+    "finansirovanie"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-11-06",
+   "title": "Приказ Минфина России от 06.11.2026 N 334 \"Об эмиссии облигаций федерального займа с постоянным купонным доходом дополнительного выпуска N 26233RMFS\"",
+   "url": "https://www.consultant.ru/document/cons_doc_LAW_548503/",
+   "rubric": "ЦЕННЫЕ БУМАГИ. РЫНОК ЦЕННЫХ БУМАГ",
+   "segments": [
+    "finansirovanie"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_bills",
+   "date": "2026-11-06",
+   "title": "Проект Федерального закона N 20886-9\"О внесении изменений в статью 219 части второй Налогового кодекса Российской Федерации\"(ред., внесенная в ГД ФС РФ, текст по состоянию на 28.10.2026)",
+   "url": "https://www.consultant.ru/law/review/209870012.html#utm_campaign=rss_zw&utm_source=rss_reader&utm_medium=rss",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_bills",
+   "date": "2026-11-06",
+   "title": "Проект Федерального закона N 20904-9\"О внесении изменений в статьи 418.4 и 418.7 части второй Налогового кодекса Российской Федерации\"(ред., внесенная в ГД ФС РФ, текст по состоянию на 28.10.2026)",
+   "url": "https://www.consultant.ru/law/review/209870010.html#utm_campaign=rss_zw&utm_source=rss_reader&utm_medium=rss",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_bills",
+   "date": "2026-11-06",
+   "title": "Проект Федерального закона N 21167-9\"О внесении изменений в статью 136 Трудового кодекса Российской Федерации\"(ред., внесенная в ГД ФС РФ, текст по состоянию на 28.10.2026)",
+   "url": "https://www.consultant.ru/law/review/209870008.html#utm_campaign=rss_zw&utm_source=rss_reader&utm_medium=rss",
+   "rubric": "",
+   "segments": [
+    "trud"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_bills",
+   "date": "2026-11-06",
+   "title": "Проект Федерального закона N 21379-9\"О внесении изменений в статью 144 Трудового кодекса Российской Федерации (в части установления единых государственных гарантий оплаты труда работникам бюджетной сферы)\"(ред., внесенная в ГД ФС РФ, текст по состоянию на 28.10.2026)",
+   "url": "https://www.consultant.ru/law/review/209870006.html#utm_campaign=rss_zw&utm_source=rss_reader&utm_medium=rss",
+   "rubric": "",
+   "segments": [
+    "byudzhet",
+    "podderzhka",
+    "trud"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_bills",
+   "date": "2026-11-06",
+   "title": "Проект Федерального закона N 22242-9\"О внесении изменения в статью 333.33 части второй Налогового кодекса Российской Федерации\"(ред., внесенная в ГД ФС РФ, текст по состоянию на 29.10.2026)",
+   "url": "https://www.consultant.ru/law/review/209870003.html#utm_campaign=rss_zw&utm_source=rss_reader&utm_medium=rss",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_bills",
+   "date": "2026-11-06",
+   "title": "Проект Федерального закона N 24858-9\"О внесении изменений в Трудовой кодекс Российской Федерации в части установления запрета премирования руководства при наличии задолженности по заработной плате\"(ред., внесенная в ГД ФС РФ, текст по состоянию на 02.11.2026)",
+   "url": "https://www.consultant.ru/law/review/209869993.html#utm_campaign=rss_zw&utm_source=rss_reader&utm_medium=rss",
+   "rubric": "",
+   "segments": [
+    "trud"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_bills",
+   "date": "2026-11-06",
+   "title": "Проект Федерального закона N 1336427-8\"О внесении изменений в Федеральный закон \"О промышленной политике в Российской Федерации\"(ред., принятая ГД ФС РФ в I чтении 28.10.2026)",
+   "url": "https://www.consultant.ru/law/review/209869986.html#utm_campaign=rss_zw&utm_source=rss_reader&utm_medium=rss",
+   "rubric": "",
+   "segments": [
+    "podderzhka"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_bills",
+   "date": "2026-11-06",
+   "title": "Проект Федерального закона N 616-9\"О внесении изменений в Бюджетный кодекс Российской Федерации и отдельные законодательные акты Российской Федерации\"(ред., принятая ГД ФС РФ в I чтении 29.10.2026)",
+   "url": "https://www.consultant.ru/law/review/209869985.html#utm_campaign=rss_zw&utm_source=rss_reader&utm_medium=rss",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_bills",
+   "date": "2026-11-06",
+   "title": "Проект Федерального закона N 1342684-8\"О внесении изменения в статью 8 Федерального закона \"О социальных гарантиях сотрудникам некоторых федеральных органов исполнительной власти и внесении изменений в отдельные законодательные акты Российской Федерации\"(ред., принятая ГД ФС РФ в I чтении 27.10.2026",
+   "url": "https://www.consultant.ru/law/review/209869984.html#utm_campaign=rss_zw&utm_source=rss_reader&utm_medium=rss",
+   "rubric": "",
+   "segments": [
+    "vneshtorg"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-05",
+   "title": "Решетников попросил Путина продлить программу казначейских кредитов для регионов",
+   "url": "https://www.vedomosti.ru/economics/news/2026/11/05/1242961-prodlit-programmu-kaznacheiskih-kreditov",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-05",
+   "title": "В каких регионах росла безработица",
+   "url": "https://www.vedomosti.ru/economics/articles/2026/11/05/1242671-v-kakih-regionah-rosla-bezrabotitsa",
+   "rubric": "",
+   "segments": [
+    "trud"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "minfin",
+   "date": "2026-11-05",
+   "title": "О нефтегазовых доходах и проведении операций по покупке/продаже иностранной валюты и золота на внутреннем валютном рынке",
+   "url": "https://minfin.gov.ru/ru/press-center/?id_4=40734",
+   "rubric": "",
+   "segments": [
+    "byudzhet",
+    "vneshtorg"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cbr_events",
+   "date": "2026-11-05",
+   "title": "Банк России публикует Резюме обсуждения ключевой ставки по итогам заседания 23 октября",
+   "url": "https://www.cbr.ru/press/event/?id=32960",
+   "rubric": "",
+   "segments": [
+    "dkp"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-11-04",
+   "title": "Собрать по 5% с миллиардеров: как Калифорния объявила войну своим богачам",
+   "url": "https://www.vedomosti.ru/economics/articles/2026/11/04/1242159-voinu-bogacham",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cbr_press",
+   "date": "2026-11-02",
+   "title": "Результаты мониторинга максимальных процентных ставок кредитных организаций (02.11.2026)",
+   "url": "https://www.cbr.ru/press/PR/?file=639292378686973469BANK_SECTOR.htm",
+   "rubric": "",
+   "segments": [
+    "finansirovanie"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-10-31",
+   "title": "Французские депутаты поддержали введение налога на интернет-трафик",
+   "url": "https://www.vedomosti.ru/politics/news/2026/10/31/1241761-frantsuzskie-deputati-podderzhali",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-10-31",
+   "title": "В Италии предложили ввести 26%-ный налог для богатых при смене резидентства",
+   "url": "https://www.vedomosti.ru/economics/news/2026/10/31/1241784-v-italii-predlozhili-nalog",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-10-31",
+   "title": "Правительство РФ выделило еще 725 млн рублей на льготные кредиты аграриям",
+   "url": "https://www.vedomosti.ru/economics/news/2026/10/31/1241737-725-mln-na-krediti-agrariyam",
+   "rubric": "",
+   "segments": [
+    "podderzhka"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-10-31",
+   "title": "Проект бюджета на ближайшую трехлетку в цифрах и графиках",
+   "url": "https://www.vedomosti.ru/economics/articles/2026/10/31/1241124-proekt-byudzheta-na-trehletku",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "gov_docs",
+   "date": "2026-10-31",
+   "title": "Правительство дополнительно выделило более 725 млн рублей на субсидирование льготных кредитов для сельхозпроизводителей",
+   "url": "http://government.ru/docs/60324/",
+   "rubric": "",
+   "segments": [
+    "podderzhka"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-10-31",
+   "title": "Информация Минэкономразвития России <О коэффициентах-дефляторах к ставке налога на добычу полезных ископаемых при добыче угля на IV квартал 2026 года>",
+   "url": "https://www.consultant.ru/document/cons_doc_LAW_547933/",
+   "rubric": "НАЛОГИ, СБОРЫ И ДРУГИЕ ОБЯЗАТЕЛЬНЫЕ ПЛАТЕЖИ",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-10-31",
+   "title": "\"Основные направления единой государственной денежно-кредитной политики на 2027 год и период 2028 и 2029 годов\" (утв. Банком России)",
+   "url": "https://www.consultant.ru/document/cons_doc_LAW_547816/",
+   "rubric": "ФИНАНСЫ. БЮДЖЕТ",
+   "segments": [
+    "byudzhet",
+    "dkp"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-10-31",
+   "title": "<Информация> ФНС России \"Когда выплата работодателем единовременной материальной помощи при рождении ребенка освобождается от уплаты страховых взносов\"",
+   "url": "https://www.consultant.ru/document/cons_doc_LAW_547692/",
+   "rubric": "НАЛОГИ, СБОРЫ И ДРУГИЕ ОБЯЗАТЕЛЬНЫЕ ПЛАТЕЖИ",
+   "segments": [
+    "nalogi",
+    "trud"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-10-31",
+   "title": "<Информация> Минэкономразвития России \"О ставках вывозных таможенных пошлин на нефть и отдельные категории товаров, выработанных из нефти, на период с 1 по 30 ноября 2026 года\"",
+   "url": "https://www.consultant.ru/document/cons_doc_LAW_547674/",
+   "rubric": "ВНЕШНЕЭКОНОМИЧЕСКАЯ ДЕЯТЕЛЬНОСТЬ. ТАМОЖЕННОЕ ДЕЛО",
+   "segments": [
+    "vneshtorg"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-10-31",
+   "title": "\"Методические рекомендации Банка России по определению финансового положения и источников происхождения денежных средств клиентов кредитных организаций в целях усиления контроля за операциями с наличными денежными средствами\" (утв. Банком России 26.10.2026 N 5-МР)",
+   "url": "https://www.consultant.ru/document/cons_doc_LAW_547667/",
+   "rubric": "БАНКОВСКОЕ ДЕЛО",
+   "segments": [
+    "finansirovanie"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-10-31",
+   "title": "Проект Постановления Правительства РФ \"О Программе государственных гарантий бесплатного оказания гражданам медицинской помощи на 2027 год и на плановый период 2028 и 2029 годов\"",
+   "url": "https://storage.consultant.ru/site20/202610/29/pr_p_291026_med.zip",
+   "rubric": "ЗДРАВООХРАНЕНИЕ",
+   "segments": [
+    "podderzhka"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-10-30",
+   "title": "ФНС начала штрафовать самозанятых за «отмену чеков»",
+   "url": "https://www.vedomosti.ru/economics/news/2026/10/30/1241408-fns-nachala-shtrafovat",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-10-30",
+   "title": "Как Госдума принимала еще один непростой бюджет в первом чтении",
+   "url": "https://www.vedomosti.ru/economics/articles/2026/10/30/1241345-kak-gosduma-prinimala",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-10-30",
+   "title": "ФНС апробирует системный контроль за сокрытием доходов самозанятых",
+   "url": "https://www.vedomosti.ru/economics/articles/2026/10/30/1241342-fns-aprobiruet-kontrol",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "minfin",
+   "date": "2026-10-30",
+   "title": "29 октября Госдума приняла в I чтении проект бюджета на предстоящие три года",
+   "url": "https://minfin.gov.ru/ru/press-center/?id_4=40727",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cbr_events",
+   "date": "2026-10-30",
+   "title": "Финансовые регуляторы стран ЕАЭС встретились в Несвиже",
+   "url": "https://www.cbr.ru/press/event/?id=32951",
+   "rubric": "",
+   "segments": [
+    "vneshtorg"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-10-29",
+   "title": "Госдума приняла в первом чтении законопроект о налоге на сверхдоходы",
+   "url": "https://www.vedomosti.ru/economics/news/2026/10/29/1241319-o-naloge-na-sverhdohodi",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-10-29",
+   "title": "Правительство предлагает отменить таможенный сбор на товары интернет-торговли",
+   "url": "https://www.vedomosti.ru/economics/news/2026/10/29/1241317-otmenit-tamozhennii-sbor",
+   "rubric": "",
+   "segments": [
+    "vneshtorg"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-10-29",
+   "title": "Силуанов: проект бюджета обеспечивает все социальные обязательства",
+   "url": "https://www.vedomosti.ru/economics/news/2026/10/29/1241226-sotsialnie-obyazatelstva",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-10-29",
+   "title": "Госдума приняла проект трехлетнего бюджета в первом чтении",
+   "url": "https://www.vedomosti.ru/economics/news/2026/10/29/1241197-gosduma-prinyala-proekt",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-10-29",
+   "title": "Силуанов: задачей нового бюджета является обеление экономики",
+   "url": "https://www.vedomosti.ru/economics/news/2026/10/29/1241192-obelenie-ekonomiki",
+   "rubric": "",
+   "segments": [
+    "byudzhet",
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-10-29",
+   "title": "Силуанов оценил в сотни миллиардов рублей рост инфляции и ставки ЦБ для бюджета",
+   "url": "https://www.vedomosti.ru/economics/news/2026/10/29/1241171-otsenil-posledstviya",
+   "rubric": "",
+   "segments": [
+    "byudzhet",
+    "dkp"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-10-29",
+   "title": "Комитет по бюджету предупредил о возможных рисках недополучения доходов казны",
+   "url": "https://www.vedomosti.ru/economics/articles/2026/10/29/1240969-komitet-po-byudzhetu-predupredil",
+   "rubric": "",
+   "segments": [
+    "byudzhet",
+    "dkp"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "minfin",
+   "date": "2026-10-29",
+   "title": "Госдума приняла в первом чтении законопроекты «бюджетного пакета», определяющие особенности формирования и исполнения бюджета на трехлетний период",
+   "url": "https://minfin.gov.ru/ru/press-center/?id_4=40726",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "minfin",
+   "date": "2026-10-29",
+   "title": "Госдума в первом чтении приняла проект поправок в Налоговый кодекс",
+   "url": "https://minfin.gov.ru/ru/press-center/?id_4=40724",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "minfin",
+   "date": "2026-10-29",
+   "title": "Госдума приняла в первом чтении законопроект о федеральном бюджете на 2027–2029 годы",
+   "url": "https://minfin.gov.ru/ru/press-center/?id_4=40723",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-10-28",
+   "title": "Подсчеты «Ведомостей»: БРИКС догоняет Запад по экономическому влиянию в Африке",
+   "url": "https://www.vedomosti.ru/politics/articles/2026/10/27/1240626-briks-oboshel-zapad",
+   "rubric": "",
+   "segments": [
+    "vneshtorg"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-10-28",
+   "title": "Какие налоговые поправки предложили скорректировать ко второму чтению депутаты",
+   "url": "https://www.vedomosti.ru/economics/articles/2026/10/28/1240638-nalogovie-popravki-predlozhili-skorrektirovat",
+   "rubric": "",
+   "segments": [
+    "byudzhet",
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-10-28",
+   "title": "Минфин готов смягчить налоговый законопроект в части ЗПИФов",
+   "url": "https://www.vedomosti.ru/economics/articles/2026/10/28/1240628-minfin-gotov-smyagchit-nalogovii-zakonoproekt",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "minfin",
+   "date": "2026-10-28",
+   "title": "Госдума ратифицировала соглашение с Южной Осетией о признании стажа работников таможенных органов",
+   "url": "https://minfin.gov.ru/ru/press-center/?id_4=40719",
+   "rubric": "",
+   "segments": [
+    "vneshtorg"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "minfin",
+   "date": "2026-10-28",
+   "title": "Госдума одобрила внесение изменений в договор с Республикой Беларусь об общих принципах налогообложения",
+   "url": "https://minfin.gov.ru/ru/press-center/?id_4=40718",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cbr_press",
+   "date": "2026-10-28",
+   "title": "Банк России принял ряд решений по макропруденциальной политике (28.10.2026)",
+   "url": "https://www.cbr.ru/press/PR/?file=639287925395179124FINSTAB.htm",
+   "rubric": "",
+   "segments": [
+    "dkp",
+    "finansirovanie",
+    "vneshtorg"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cbr_events",
+   "date": "2026-10-28",
+   "title": "Банк России опубликовал Основные направления денежно-кредитной политики на 2027–2029 годы",
+   "url": "https://www.cbr.ru/press/event/?id=32941",
+   "rubric": "",
+   "segments": [
+    "dkp"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cbr_events",
+   "date": "2026-10-28",
+   "title": "Инфляционные ожидания в октябре снизились",
+   "url": "https://www.cbr.ru/press/event/?id=32938",
+   "rubric": "",
+   "segments": [
+    "dkp"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-10-27",
+   "title": "Депутаты предложили скорректировать законопроект о налоге на сверхприбыль",
+   "url": "https://www.vedomosti.ru/economics/articles/2026/10/27/1240480-deputati-predlozhili",
+   "rubric": "",
+   "segments": [
+    "byudzhet",
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-10-27",
+   "title": "Бизнес и юристы выразили обеспокоенность возможным расширением полномочий ФНС",
+   "url": "https://www.vedomosti.ru/economics/articles/2026/10/27/1240327-biznes-i-yuristi-virazili-obespokoennost",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "minfin",
+   "date": "2026-10-27",
+   "title": "Минфин России предлагает усовершенствовать порядок предоставления льгот по туристическому налогу",
+   "url": "https://minfin.gov.ru/ru/press-center/?id_4=40721",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "minfin",
+   "date": "2026-10-27",
+   "title": "Общий объем финансирования образования из федерального и региональных бюджетов в 2027–2029 годах составит более 8 трлн рублей ежегодно",
+   "url": "https://minfin.gov.ru/ru/press-center/?id_4=40716",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "minfin",
+   "date": "2026-10-27",
+   "title": "В Госдуме завершились «нулевые чтения» проекта федерального бюджета на 2027–2029 годы",
+   "url": "https://minfin.gov.ru/ru/press-center/?id_4=40715",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "minfin",
+   "date": "2026-10-27",
+   "title": "Трехсторонняя комиссия по вопросам межбюджетных отношений одобрила методики и расчеты межбюджетных трансфертов к первому чтению проекта бюджета на 2027–2029 годы",
+   "url": "https://minfin.gov.ru/ru/press-center/?id_4=40714",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-10-26",
+   "title": "Россияне оплатили налоги через «Госуслуги» 16,3 млн раз с начала года",
+   "url": "https://www.vedomosti.ru/economics/news/2026/10/26/1240131-rossiyane-oplatili-nalogi",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-10-26",
+   "title": "ЕР поддержит проект бюджета на 2027–2029 годы",
+   "url": "https://www.vedomosti.ru/economics/news/2026/10/26/1240113-er-podderzhit",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "minfin",
+   "date": "2026-10-26",
+   "title": "На площадке Госдумы проходят «нулевые чтения» проекта федерального бюджета на 2027-2029 годы",
+   "url": "https://minfin.gov.ru/ru/press-center/?id_4=40713",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cbr_events",
+   "date": "2026-10-26",
+   "title": "В сентябре рост корпоративного кредитования замедлился, в рознице ускорилась ипотека",
+   "url": "https://www.cbr.ru/press/event/?id=32932",
+   "rubric": "",
+   "segments": [
+    "finansirovanie"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-10-25",
+   "title": "Путин: внешний долг России находится на уровне 2,6% ВВП",
+   "url": "https://www.vedomosti.ru/economics/news/2026/10/25/1239920-vneshnii-dolg-rossii",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-10-24",
+   "title": "\"Перечень нормативных правовых актов (их отдельных положений), содержащих обязательные требования. Федеральный государственный контроль (надзор) за выполнением частным агентством занятости требований аккредитации на право осуществления деятельности по предоставлению труда работников (персонала)\" (ут",
+   "url": "https://www.consultant.ru/document/cons_doc_LAW_547594/",
+   "rubric": "КОНСТИТУЦИОННЫЙ СТРОЙ. ОСНОВЫ ГОСУДАРСТВЕННОГО УПРАВЛЕНИЯ",
+   "segments": [
+    "trud"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-10-24",
+   "title": "\"Исчерпывающий перечень сведений, которые могут запрашиваться Федеральной службой по труду и занятости у контролируемых лиц при осуществлении федерального государственного контроля (надзора) в сфере социального обслуживания\" (утв. Рострудом)",
+   "url": "https://www.consultant.ru/document/cons_doc_LAW_547582/",
+   "rubric": "КОНСТИТУЦИОННЫЙ СТРОЙ. ОСНОВЫ ГОСУДАРСТВЕННОГО УПРАВЛЕНИЯ",
+   "segments": [
+    "trud"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-10-24",
+   "title": "<Информация> ФНС России \"28 октября наступает единый срок уплаты авансовых платежей по налогам на имущество организаций за третий квартал\"",
+   "url": "https://www.consultant.ru/document/cons_doc_LAW_547494/",
+   "rubric": "НАЛОГИ, СБОРЫ И ДРУГИЕ ОБЯЗАТЕЛЬНЫЕ ПЛАТЕЖИ",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-10-24",
+   "title": "\"Клинические рекомендации \"Другие нарушения накопления липидов (дефицит лизосомной кислой липазы)\" (одобрены Минздравом России)",
+   "url": "https://www.consultant.ru/document/cons_doc_LAW_547481/",
+   "rubric": "ЗДРАВООХРАНЕНИЕ",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-10-24",
+   "title": "\"Обобщение практики оказания консультационных услуг по вопросам корпоративного управления, налогообложения, бухгалтерского сопровождения и права в иностранных юрисдикциях аудиторскими организациями\" (одобрено Решением Правления СРО ААС 16.10.2026, протокол N 805)",
+   "url": "https://www.consultant.ru/document/cons_doc_LAW_547427/",
+   "rubric": "БУХГАЛТЕРСКИЙ УЧЕТ. СТАТИСТИКА",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-10-24",
+   "title": "<Информация> СФР \"Граждане из приграничья смогут оформить пособие на детей в упрощенном режиме\"",
+   "url": "https://www.consultant.ru/document/cons_doc_LAW_547323/",
+   "rubric": "СОЦИАЛЬНОЕ ОБЕСПЕЧЕНИЕ. ПОСОБИЯ И ЛЬГОТЫ",
+   "segments": [
+    "trud"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-10-24",
+   "title": "\"Соглашение о продлении срока действия на 2026 - 2029 годы Отраслевого соглашения по федеральным государственным бюджетным и казенным учреждениям, находящимся в ведении Министерства труда и социальной защиты Российской Федерации, на 2023 - 2026 годы\" (утв. Общероссийским профессиональным союзом рабо",
+   "url": "https://www.consultant.ru/document/cons_doc_LAW_547271/",
+   "rubric": "ТРУД И ЗАНЯТОСТЬ",
+   "segments": [
+    "byudzhet",
+    "trud"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-10-24",
+   "title": "<Информация> ФНС России \"Изменился формат представления организациями финансового рынка информации о счетах клиентов\"",
+   "url": "https://www.consultant.ru/document/cons_doc_LAW_547265/",
+   "rubric": "НАЛОГИ, СБОРЫ И ДРУГИЕ ОБЯЗАТЕЛЬНЫЕ ПЛАТЕЖИ",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-10-24",
+   "title": "<Информация> ФНС России \"Обновлена форма декларации по ЕСХН за 2026 год\"",
+   "url": "https://www.consultant.ru/document/cons_doc_LAW_547172/",
+   "rubric": "НАЛОГИ, СБОРЫ И ДРУГИЕ ОБЯЗАТЕЛЬНЫЕ ПЛАТЕЖИ",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-10-24",
+   "title": "<Информация> ФНС России \"ФНС России разъяснила, как получить налоговое уведомление за 2025 год на бумаге\"",
+   "url": "https://www.consultant.ru/document/cons_doc_LAW_547073/",
+   "rubric": "НАЛОГИ, СБОРЫ И ДРУГИЕ ОБЯЗАТЕЛЬНЫЕ ПЛАТЕЖИ",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-10-24",
+   "title": "\"Перечень поручений по итогам заседания Совета по стратегическому развитию и национальным проектам\" (утв. Президентом РФ 15.10.2026 N Пр-2595)",
+   "url": "https://www.consultant.ru/document/cons_doc_LAW_547059/",
+   "rubric": "КОНСТИТУЦИОННЫЙ СТРОЙ. ОСНОВЫ ГОСУДАРСТВЕННОГО УПРАВЛЕНИЯ",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-10-24",
+   "title": "Проект Федерального закона N 17096-9 \"О внесении изменения в статью 256 Трудового кодекса Российской Федерации\"",
+   "url": "https://storage.consultant.ru/site20/202610/23/pr_231026_096.pdf",
+   "rubric": "СОЦИАЛЬНОЕ ОБЕСПЕЧЕНИЕ. ПОСОБИЯ И ЛЬГОТЫ",
+   "segments": [
+    "trud"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-10-24",
+   "title": "Проект Постановления Правительства РФ \"О фиксированном размере страховых взносов на обязательное социальное страхование от несчастных случаев на производстве и профессиональных заболеваний, уплачиваемых организациями и индивидуальными предпринимателями, применяющими специальный налоговый режим \"Авто",
+   "url": "https://storage.consultant.ru/site20/202610/22/pr_p_221026.rtf",
+   "rubric": "НАЛОГИ, СБОРЫ И ДРУГИЕ ОБЯЗАТЕЛЬНЫЕ ПЛАТЕЖИ",
+   "segments": [
+    "nalogi",
+    "trud"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-10-24",
+   "title": "Проект Положения Банка России \"О порядке ведения кассовых операций и правилах хранения, перевозки и инкассации наличных денег в кредитных организациях\"",
+   "url": "https://storage.consultant.ru/site20/202610/21/bank_211026.zip",
+   "rubric": "БАНКОВСКОЕ ДЕЛО",
+   "segments": [
+    "finansirovanie"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-10-23",
+   "title": "ЦБ рассчитывает на дезинфляционный характер нового проекта бюджета",
+   "url": "https://www.vedomosti.ru/economics/news/2026/10/23/1239673-dezinflyatsionnii-harakter",
+   "rubric": "",
+   "segments": [
+    "byudzhet",
+    "dkp"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-10-23",
+   "title": "Чебесков: легализация онлайн-казино может дать бюджету 100 млрд рублей в год",
+   "url": "https://www.vedomosti.ru/economics/news/2026/10/23/1239617-legalizatsiya-onlain-kazino",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-10-23",
+   "title": "Владельцы ПВЗ попросили не облагать налогом кадастровую стоимость их помещений",
+   "url": "https://www.vedomosti.ru/economics/articles/2026/10/23/1239439-vladeltsi-pvz-poprosili",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "minfin",
+   "date": "2026-10-23",
+   "title": "Алексей Сазанов: автоматизация операций и применение искусственного интеллекта оптимизируют работу таможенников и ускорят перемещение товаров через границу",
+   "url": "https://minfin.gov.ru/ru/press-center/?id_4=40710",
+   "rubric": "",
+   "segments": [
+    "vneshtorg"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_week",
+   "date": "2026-10-23",
+   "title": "<Информация> Банка России от 23.10.2026 \"Банк России принял решение сохранить ключевую ставку на уровне 14,00% годовых\"",
+   "url": "https://www.consultant.ru/document/cons_doc_LAW_547497/",
+   "rubric": "БАНКОВСКОЕ ДЕЛО",
+   "segments": [
+    "dkp",
+    "finansirovanie"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_bills",
+   "date": "2026-10-23",
+   "title": "Проект Федерального закона N 12892-9\"О внесении изменений в Трудовой кодекс в части предоставления оплачиваемого отпуска членам семьи погибшего (умершего) участника специальной военной операции, а также членам семьи участника специальной военной операции, получившего ранение, контузию или увечье\"(ре",
+   "url": "https://www.consultant.ru/law/review/209857263.html#utm_campaign=rss_zw&utm_source=rss_reader&utm_medium=rss",
+   "rubric": "",
+   "segments": [
+    "trud"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_bills",
+   "date": "2026-10-23",
+   "title": "Проект Федерального закона N 13748-9\"О внесении изменений в статью 164 части второй Налогового кодекса Российской Федерации\"(ред., внесенная в ГД ФС РФ, текст по состоянию на 19.10.2026)",
+   "url": "https://www.consultant.ru/law/review/209857259.html#utm_campaign=rss_zw&utm_source=rss_reader&utm_medium=rss",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_bills",
+   "date": "2026-10-23",
+   "title": "Проект Федерального закона N 1265989-8\"О внесении изменений в Федеральный закон \"О введении в действие Земельного кодекса Российской Федерации\" и статью 70 Федерального закона \"О государственной регистрации недвижимости\"(ред., принятая ГД ФС РФ в I чтении 15.10.2026)",
+   "url": "https://www.consultant.ru/law/review/209857252.html#utm_campaign=rss_zw&utm_source=rss_reader&utm_medium=rss",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_bills",
+   "date": "2026-10-23",
+   "title": "Проект Федерального закона N 1264919-8\"О внесении изменения в статью 333.36 части второй Налогового кодекса Российской Федерации\"(ред., принятая ГД ФС РФ в I чтении 15.10.2026)",
+   "url": "https://www.consultant.ru/law/review/209857247.html#utm_campaign=rss_zw&utm_source=rss_reader&utm_medium=rss",
+   "rubric": "",
+   "segments": [
+    "nalogi",
+    "vneshtorg"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_bills",
+   "date": "2026-10-23",
+   "title": "Проект Федерального закона N 1272209-8\"О внесении изменений в статью 88 части первой и статью 214.10 части второй Налогового кодекса Российской Федерации\"(ред., принятая ГД ФС РФ в I чтении 15.10.2026)",
+   "url": "https://www.consultant.ru/law/review/209857246.html#utm_campaign=rss_zw&utm_source=rss_reader&utm_medium=rss",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_bills",
+   "date": "2026-10-23",
+   "title": "Проект Федерального закона N 1285748-8\"О внесении изменения в статью 333.35 части второй Налогового кодекса Российской Федерации\"(ред., принятая ГД ФС РФ в I чтении 15.10.2026)",
+   "url": "https://www.consultant.ru/law/review/209857245.html#utm_campaign=rss_zw&utm_source=rss_reader&utm_medium=rss",
+   "rubric": "",
+   "segments": [
+    "nalogi",
+    "vneshtorg"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_bills",
+   "date": "2026-10-23",
+   "title": "Проект Федерального закона N 1236829-8\"О внесении изменений в Федеральный закон \"О банках и банковской деятельности\"(ред., принятая ГД ФС РФ в I чтении 20.10.2026)",
+   "url": "https://www.consultant.ru/law/review/209857243.html#utm_campaign=rss_zw&utm_source=rss_reader&utm_medium=rss",
+   "rubric": "",
+   "segments": [
+    "finansirovanie"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_bills",
+   "date": "2026-10-23",
+   "title": "Проект Федерального закона N 1236943-8\"О внесении изменений в статью 18 Федерального закона \"О Центральном банке Российской Федерации (Банке России)\" и Федеральный закон \"О валютном регулировании и валютном контроле\"(ред., принятая ГД ФС РФ в I чтении 20.10.2026)",
+   "url": "https://www.consultant.ru/law/review/209857242.html#utm_campaign=rss_zw&utm_source=rss_reader&utm_medium=rss",
+   "rubric": "",
+   "segments": [
+    "finansirovanie",
+    "vneshtorg"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_bills",
+   "date": "2026-10-23",
+   "title": "Проект Федерального закона N 1327032-8\"О внесении изменения в Федеральный закон \"О страховых пенсиях\"(ред., принятая ГД ФС РФ в I чтении 14.10.2026)",
+   "url": "https://www.consultant.ru/law/review/209857240.html#utm_campaign=rss_zw&utm_source=rss_reader&utm_medium=rss",
+   "rubric": "",
+   "segments": [
+    "byudzhet",
+    "dkp"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cons_bills",
+   "date": "2026-10-23",
+   "title": "Проект Федерального закона N 1291817-8\"О внесении изменений в статью 370 Трудового кодекса Российской Федерации\"(ред., принятая ГД ФС РФ в I чтении 15.10.2026)",
+   "url": "https://www.consultant.ru/law/review/209857239.html#utm_campaign=rss_zw&utm_source=rss_reader&utm_medium=rss",
+   "rubric": "",
+   "segments": [
+    "trud"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cbr_events",
+   "date": "2026-10-23",
+   "title": "Заявление Председателя Банка России Эльвиры Набиуллиной по итогам заседания Совета директоров Банка России 23 октября 2026 года",
+   "url": "https://www.cbr.ru/press/event/?id=32929",
+   "rubric": "",
+   "segments": [
+    "dkp"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "minfin",
+   "date": null,
+   "title": "Правительство России одобрило исполнение федерального бюджета за 9 месяцев 2026 года",
+   "url": "https://minfin.gov.ru/ru/press-center/?id_4=40789",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  }
+ ]
+}
