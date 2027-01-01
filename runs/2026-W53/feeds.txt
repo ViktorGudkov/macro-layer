@@ -1,0 +1,8 @@
+FEEDS_STATS since=2026-12-25 items=27 new=27 sources_ok=5/7 minfin_last_id=40845 FAILED=cons_bills,cons_week
+FEEDS_SOURCE cbr_events ok=True  fetched=100  kept=5
+FEEDS_SOURCE cbr_press  ok=True  fetched=20   kept=0
+FEEDS_SOURCE cons_bills ok=False fetched=0    kept=0    RuntimeError: http 502
+FEEDS_SOURCE cons_week  ok=False fetched=0    kept=0    RuntimeError: archive http 502
+FEEDS_SOURCE gov_docs   ok=True  fetched=20   kept=1
+FEEDS_SOURCE minfin     ok=True  fetched=0    kept=0
+FEEDS_SOURCE vedomosti  ok=True  fetched=200  kept=21

@@ -1,0 +1,373 @@
+{
+ "today": "2027-01-01",
+ "since": "2026-12-25",
+ "state": {
+  "minfin_last_id": 40845
+ },
+ "sources": {
+  "cbr_events": {
+   "ok": true,
+   "fetched": 100,
+   "kept": 5
+  },
+  "cbr_press": {
+   "ok": true,
+   "fetched": 20,
+   "kept": 0
+  },
+  "gov_docs": {
+   "ok": true,
+   "fetched": 20,
+   "kept": 1
+  },
+  "vedomosti": {
+   "ok": true,
+   "fetched": 200,
+   "kept": 21
+  },
+  "cons_bills": {
+   "ok": false,
+   "fetched": 0,
+   "error": "RuntimeError: http 502"
+  },
+  "minfin": {
+   "ok": true,
+   "fetched": 0
+  },
+  "cons_week": {
+   "ok": false,
+   "fetched": 0,
+   "error": "RuntimeError: archive http 502"
+  }
+ },
+ "items": [
+  {
+   "source": "vedomosti",
+   "date": "2027-01-01",
+   "title": "С 2027 года доступны налоговые вычеты на проценты от вкладов",
+   "url": "https://www.vedomosti.ru/finance/news/2027/01/01/1425517-dostupni-nalogovie",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2027-01-01",
+   "title": "Что меняется в налогах и сборах для бизнеса и граждан в 2027 году",
+   "url": "https://www.vedomosti.ru/economics/articles/2027/01/01/1425432-chto-menyaetsya-v-nalogah",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-12-31",
+   "title": "«Русский Давос» пройдет в Манжероке",
+   "url": "https://www.vedomosti.ru/economics/articles/2026/12/31/1425255-russkii-davos",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-12-30",
+   "title": "Перечисления ФТС в бюджет в 2026 году перевыполнили план до 106,24%",
+   "url": "https://www.vedomosti.ru/economics/news/2026/12/30/1425284-fts-v-byudzhet",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-12-30",
+   "title": "Снижение порога доходов МСП для уплаты НДС принесло в бюджет 280 млрд рублей",
+   "url": "https://www.vedomosti.ru/economics/news/2026/12/30/1425160-poroga-dohodov",
+   "rubric": "",
+   "segments": [
+    "byudzhet",
+    "nalogi",
+    "podderzhka"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-12-30",
+   "title": "Силуанов: налог на доходы с вкладов не затронет большинство россиян",
+   "url": "https://www.vedomosti.ru/economics/news/2026/12/30/1425098-nalog-na-dohodi",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cbr_events",
+   "date": "2026-12-30",
+   "title": "Банк России публикует Резюме обсуждения ключевой ставки по итогам заседания 18 декабря",
+   "url": "https://www.cbr.ru/press/event/?id=33128",
+   "rubric": "",
+   "segments": [
+    "dkp"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-12-29",
+   "title": "Силуанов не фиксирует массового ухода малого бизнеса из-за налоговых изменений",
+   "url": "https://www.vedomosti.ru/economics/news/2026/12/29/1424965-uhoda-malogo-biznesa",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-12-29",
+   "title": "Силуанов: бюджет на 2027 год предусматривает ключевую ставку на уровне 13%",
+   "url": "https://www.vedomosti.ru/economics/news/2026/12/29/1424951-stavku-na-13",
+   "rubric": "",
+   "segments": [
+    "byudzhet",
+    "dkp"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-12-29",
+   "title": "Силуанов: налоговую будут интересовать частые переводы",
+   "url": "https://www.vedomosti.ru/economics/news/2026/12/29/1424948-perevodi-mezhdu-rodstvennikami",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-12-29",
+   "title": "Силуанов: доходы бюджета от приватизации составят 391 млрд рублей",
+   "url": "https://www.vedomosti.ru/economics/news/2026/12/29/1424944-dohodi-byudzheta",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-12-29",
+   "title": "В ФНС рассказали, кого затронет усиленный контроль за банковскими переводами",
+   "url": "https://www.vedomosti.ru/economics/news/2026/12/29/1424685-v-fns-rasskazali",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-12-29",
+   "title": "Силуанов анонсировал пересмотр подхода к привлечению госзаимствований",
+   "url": "https://www.vedomosti.ru/economics/articles/2026/12/29/1424936-peresmotr-goszaimstvovanii",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cbr_events",
+   "date": "2026-12-29",
+   "title": "Комментарий Банка России об операциях со средствами ФНБ на внутреннем валютном рынке в первом полугодии 2027 года",
+   "url": "https://www.cbr.ru/press/event/?id=33121",
+   "rubric": "",
+   "segments": [
+    "byudzhet",
+    "vneshtorg"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cbr_events",
+   "date": "2026-12-29",
+   "title": "Банк России продлил льготный период для бизнеса по операциям с цифровыми рублями",
+   "url": "https://www.cbr.ru/press/event/?id=33120",
+   "rubric": "",
+   "segments": [
+    "finansirovanie"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-12-28",
+   "title": "Путин подписал закон об освобождении операций с USDT от НДС",
+   "url": "https://www.vedomosti.ru/economics/news/2026/12/28/1424654-putin-podpisal-zakon",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-12-28",
+   "title": "Силуанов: ненефтегазовые доходы бюджета России вырастут на 20% в 2026 году",
+   "url": "https://www.vedomosti.ru/economics/news/2026/12/28/1424624-neneftegazovie-dohodi-virastut",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-12-28",
+   "title": "Правительство подготовит законопроект о повышении пошлин за российские визы",
+   "url": "https://www.vedomosti.ru/economics/news/2026/12/28/1424416-povishenii-poshlin",
+   "rubric": "",
+   "segments": [
+    "vneshtorg"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-12-28",
+   "title": "Путин поручил кабмину и ЦБ продолжить работу по обелению экономики",
+   "url": "https://www.vedomosti.ru/economics/articles/2026/12/28/1424445-obeleniyu-ekonomiki",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-12-28",
+   "title": "Правительство допустило платформу RWB к госзакупкам для школ и детсадов",
+   "url": "https://www.vedomosti.ru/business/news/2026/12/28/1424661-pravitelstvo-dopustilo-platformu",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-12-27",
+   "title": "Руководители Минцифры получили доступ к закрытым данным ФНС об IT и СМИ",
+   "url": "https://www.vedomosti.ru/economics/news/2026/12/27/1424261-rukovoditeli-mintsifri-poluchili",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-12-25",
+   "title": "Путин: дефицит бюджета в 2,7% ВВП говорит о напряженной работе Минфина и кабмина",
+   "url": "https://www.vedomosti.ru/politics/news/2026/12/25/1424029-minfina-kabmina",
+   "rubric": "",
+   "segments": [
+    "byudzhet"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-12-25",
+   "title": "В поисках налогового делегата",
+   "url": "https://www.vedomosti.ru/opinion/columns/2026/12/25/1423822-v-poiskah-nalogovogo-delegata",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "vedomosti",
+   "date": "2026-12-25",
+   "title": "В России могут снизить НДС на услуги беспилотного такси до 10%",
+   "url": "https://www.vedomosti.ru/economics/news/2026/12/25/1423944-nds-na-taksi",
+   "rubric": "",
+   "segments": [
+    "nalogi"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "gov_docs",
+   "date": "2026-12-25",
+   "title": "Правительство дополнительно направит 1 млрд рублей на возмещение затрат по субсидируемым авиаперевозкам для пассажиров льготных категорий",
+   "url": "http://government.ru/docs/60879/",
+   "rubric": "",
+   "segments": [
+    "podderzhka"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cbr_events",
+   "date": "2026-12-25",
+   "title": "Отсрочка по кредитам МСП в регионах со средним уровнем реагирования: регулятор продлил свои рекомендации",
+   "url": "https://www.cbr.ru/press/event/?id=33112",
+   "rubric": "",
+   "segments": [
+    "podderzhka"
+   ],
+   "why": "keyword",
+   "known": false
+  },
+  {
+   "source": "cbr_events",
+   "date": "2026-12-25",
+   "title": "Цифровые рубли: лимит пополнения увеличен",
+   "url": "https://www.cbr.ru/press/event/?id=33086",
+   "rubric": "",
+   "segments": [
+    "finansirovanie"
+   ],
+   "why": "keyword",
+   "known": false
+  }
+ ]
+}

@@ -1,0 +1,3 @@
+FUSES_STATS facts 101 -> 114 removed=10 added=23 bytes 183049 -> 200259
+FUSES TRIPPED
+  - appended: 13 new facts + 7 new recipes (> 10 in one run)
