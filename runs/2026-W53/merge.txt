@@ -1,0 +1,2 @@
+MERGE macro.md: принято 29, отклонено 0, классы ['annual', 'slow']
+MERGE_STATS profile=macro.md replaced_by_id=10 replaced_by_topic=0 refreshed=6 appended=13 older_rejected=0 unknown_ids=0 stale_left=2
